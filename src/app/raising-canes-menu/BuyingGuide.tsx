@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { menuItem } from "@/data/menu";
 import Link from "next/link";
 import { combos, stores, catalog } from "./prices";
 
@@ -37,6 +39,7 @@ export function BuyingGuide({
   store: number;
   load: (basket: Basket, people: number) => void;
 }) {
+  const [pour, setPour] = useState(16);
   const city = stores[store][0];
   function cost(basket: Basket, index = store) {
     let sum = 0;
@@ -47,6 +50,16 @@ export function BuyingGuide({
     }
     return sum;
   }
+  const ranked = combos
+    .map(({ id, name, prices }) => {
+      const grams = Number(menuItem(id).protein);
+      const cents = prices[store]!;
+      return { id, name, grams, cents, ratio: (grams * 100) / cents };
+    })
+    .sort((a, b) => b.ratio - a.ratio);
+  const glasses = Math.floor(128 / pour);
+  const tea = cost({ "sweet-tea-jug": 1 })!;
+  const lemonade = cost({ "lemonade-jug": 1 })!;
   const plus = cost({ "3-finger-combo": 1, "chicken-finger": 1 })!;
   const box = cost({ "box-combo": 1 })!;
   const two = cost({ "3-finger-combo": 2 })!;
@@ -195,6 +208,109 @@ export function BuyingGuide({
           </li>
         </ol>
       </section>
+      <section id="protein-value" className="fg-pair">
+        <div>
+          <p className="eyebrow">
+            <span className="checks" />
+            {city} · Protein per dollar
+          </p>
+          <h2>
+            Which Raising Cane’s combo gives you the most protein for your
+            money?
+          </h2>
+          <p>
+            The {ranked[0].name} leads at{" "}
+            <strong>
+              {ranked[0].ratio.toFixed(2)} g of protein per dollar
+            </strong>{" "}
+            in this store’s sample. If you want at least 50 g for the lowest
+            total price, the Sandwich Combo reaches that mark for{" "}
+            {dollars(full)}. That leaves {dollars(caniac - full)} in your budget
+            compared with the Caniac.
+          </p>
+          <p>
+            To compare your local prices, divide the grams of protein in the
+            standard meal by its price in dollars. Use the full combo price even
+            if you skip the drink. The figures here use the nutrition guide’s
+            combo values before any drink or extra items.
+          </p>
+          <p>
+            See{" "}
+            <Link prefetch={false} href="/high-protein-orders">
+              high-protein orders at Cane’s
+            </Link>{" "}
+            for options with different calorie totals.
+          </p>
+        </div>
+        <div className="fg-list surface">
+          <h3>Combo rankings at {city} prices</h3>
+          {ranked.map(({ id, name, grams, cents, ratio }) => (
+            <div key={id}>
+              <b>
+                {name}
+                <small className="pm-equation">
+                  {grams} g ÷ {dollars(cents)}
+                </small>
+              </b>
+              <span>{ratio.toFixed(2)} g/$</span>
+            </div>
+          ))}
+        </div>
+      </section>
+      <section id="box-extras">
+        <p className="eyebrow">
+          <span className="checks" />
+          {city} · Custom orders
+        </p>
+        <h2>How much does a Box Combo cost with extras?</h2>
+        <p>
+          Start with the {dollars(box)} Box Combo. It already comes with four
+          fingers, one toast and one sauce, so each example adds a second
+          serving of one item or a fifth finger. These are separate purchases.
+          Ask your restaurant about substitutions before assuming a swap costs
+          the same.
+        </p>
+        <div className="fg-cards">
+          {["canes-sauce", "texas-toast", "chicken-finger"].map((id) => {
+            const food = menuItem(id);
+            const extra = cost({ [id]: 1 })!;
+            return (
+              <article className="surface" key={id}>
+                <h3>Extra {food.name}</h3>
+                <strong className="fg-price">{dollars(box + extra)}</strong>
+                <small>Box price + {dollars(extra)}</small>
+                <p>
+                  Adds {food.calories} calories and {food.protein} g of protein.
+                  The food total comes to{" "}
+                  {(
+                    menuItem("box-combo").calories + food.calories
+                  ).toLocaleString("en-US")}{" "}
+                  calories before your drink.
+                </p>
+                <Link
+                  prefetch={false}
+                  href={"/?box-combo=1&" + id + "=1#calculator"}
+                >
+                  Calculate with {food.name} →
+                </Link>
+              </article>
+            );
+          })}
+        </div>
+        <div className="fg-caption">
+          If you want a fifth finger and a second sauce, the Box with both costs{" "}
+          {dollars(box + cost({ "chicken-finger": 1, "canes-sauce": 1 })!)}. For{" "}
+          {dollars(
+            caniac - box - cost({ "chicken-finger": 1, "canes-sauce": 1 })!,
+          )}{" "}
+          more, the Caniac gives you a sixth finger and a 32 oz drink instead of
+          22 oz. Compare{" "}
+          <Link prefetch={false} href="/combo-comparison">
+            full combo nutrition
+          </Link>{" "}
+          before choosing.
+        </div>
+      </section>
       <section id="party-budget" className="fg-pair">
         <div>
           <p className="eyebrow">
@@ -248,6 +364,69 @@ export function BuyingGuide({
             One US gallon divides into eight 16 oz servings before ice. If you
             want one full order of fries per guest, add another $9.96 at these
             stores.
+          </p>
+        </div>
+      </section>
+      <section id="gallon-prices" className="fg-pair">
+        <div>
+          <p className="eyebrow">
+            <span className="checks" />
+            {city} · Drinks for a group
+          </p>
+          <h2>
+            How much is a gallon of Raising Cane’s tea or lemonade per glass?
+          </h2>
+          <p>
+            Sweet and unsweet tea each cost {dollars(tea)} per gallon at this
+            sample store. Lemonade costs {dollars(lemonade)}, so switching one
+            jug to tea saves {dollars(lemonade - tea)}. For a mixed order, one
+            tea and one lemonade cost {dollars(tea + lemonade)}.
+          </p>
+          <p>
+            Choose how much liquid you plan to pour into each cup. A US gallon
+            holds 128 fluid ounces. For a cup filled partly with ice, use the
+            amount of drink you pour. Count refills as extra servings.
+          </p>
+          <p>
+            Compare{" "}
+            <Link prefetch={false} href="/raising-canes-drink-calories">
+              tea and lemonade calories by size
+            </Link>{" "}
+            or <a href="#drinks">add jugs to your estimate</a>.
+          </p>
+        </div>
+        <div className="fg-list surface">
+          <h3>Cost per full glass</h3>
+          <div
+            role="group"
+            aria-label="Drink poured per glass"
+            className="pm-pours"
+          >
+            {[8, 12, 16].map((oz) => (
+              <button
+                key={oz}
+                aria-pressed={pour === oz}
+                onClick={() => setPour(oz)}
+              >
+                {oz} oz
+              </button>
+            ))}
+          </div>
+          <p aria-live="polite">
+            <strong>{glasses} full glasses</strong> per gallon · {128 % pour} fl
+            oz left over
+          </p>
+          <div>
+            <b>Sweet or unsweet tea</b>
+            <span>{dollars(tea / glasses)}</span>
+          </div>
+          <div>
+            <b>Lemonade</b>
+            <span>{dollars(lemonade / glasses)}</span>
+          </div>
+          <p>
+            Each price divides the whole jug cost among full glasses only,
+            rounded to the nearest cent.
           </p>
         </div>
       </section>

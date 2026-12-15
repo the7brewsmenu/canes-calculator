@@ -130,6 +130,31 @@ export default function Sides() {
         <Link href="/gluten-free-menu#gluten-swaps">substitution guide</Link> if
         you’re checking wheat or shared frying oil.
       </p>
+      <h2 id="shared-sides">How much is a shared side of fries and toast?</h2>
+      <p>
+        If two people want both hot sides, one order of fries and one slice of
+        Texas Toast add up to 570 calories and 620 mg sodium. Split both evenly
+        and each plate gets about 285 calories and 310 mg sodium from sides
+        alone.
+      </p>
+      <div className="guide-example">
+        <h3>One slice each, fries in the middle</h3>
+        <p>
+          With two slices instead of one, each person gets a full toast and half
+          the fries. That’s 360 calories per person. The{" "}
+          <Link href="/?crinkle-cut-fries=1&texas-toast=2#calculator">
+            shared sides total
+          </Link>{" "}
+          shows 720 calories for the table. Divide only the shared items before
+          adding your own chicken and dip.
+        </p>
+      </div>
+      <p>
+        At the Houston sample prices, one order of fries and two slices cost
+        $5.25 before tax. Check{" "}
+        <Link href="/raising-canes-menu#extras">individual side prices</Link>{" "}
+        before buying extra toast if your combo already has a slice.
+      </p>
     </Article>
   );
 }

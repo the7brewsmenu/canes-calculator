@@ -134,6 +134,29 @@ export default function Hours() {
         </Link>
         .
       </p>
+      <h2 id="pickup-window">What time should you leave for Sunday pickup?</h2>
+      <p>
+        Work backward from the pickup time you can actually select. Say the
+        first available slot is 7:45 pm and your drive takes 25 minutes.
+        Allowing another 10 minutes to park and walk in gives you a 7:10 pm
+        departure. If you leave at 7:30, you’ll reach the counter around 8:05,
+        which could put you outside the dining room’s hours.
+      </p>
+      <div className="guide-example">
+        <h3>The restaurant is open, but there’s no pickup slot</h3>
+        <p>
+          Check the date, address and service selected at checkout. If you can
+          see a later slot, compare it with your arrival time before paying. If
+          the only listed service is the drive-thru and you’re arriving without
+          a car, call the restaurant to ask where you can collect the order.
+        </p>
+      </div>
+      <p>
+        For a team meal, ask whether the restaurant can prepare your{" "}
+        <Link href="/raising-canes-menu#tailgates">Tailgate size</Link> by the
+        requested time. Give the person collecting it the restaurant address,
+        pickup name and confirmed time.
+      </p>
     </Article>
   );
 }

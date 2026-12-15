@@ -65,6 +65,23 @@ export default function Page() {
         <Link href="/about-us#estimates">rounding and estimation method</Link>{" "}
         for details.
       </p>
+      <h2 id="menu-ranges">
+        Why a menu calorie range can differ from a calculator total
+      </h2>
+      <p>
+        The <Link href="/raising-canes-menu#combos">menu price cards</Link> show
+        advertised ranges. A calculator link opens a specific set of nutrition
+        entries. For example, the Box Combo card starts at 1,290 calories, while
+        the nutrition guide lists 1,270 for the base combo. The two publications
+        give different starting figures.
+      </p>
+      <p>
+        For a meal with regular sweet tea, the calculator adds the drink’s 230
+        calories to the guide’s 1,270, giving{" "}
+        <Link href="/about-us#calculation">1,500 calories</Link>. Adding the
+        drink to the upper end of the advertised range could count it twice. Use
+        the same source and drink size when comparing two orders.
+      </p>
       <h2 id="prices">Prices, hours and availability</h2>
       <p>
         The <Link href="/raising-canes-menu#sources">price calculator</Link>{" "}

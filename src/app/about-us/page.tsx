@@ -107,6 +107,29 @@ export default function Page() {
         tied to the original combo. Check the replacement ingredients with
         staff.
       </p>
+      <h2 id="verify-entry">How to verify a nutrition entry</h2>
+      <p>
+        To check a result against the restaurant’s guide, first match the item
+        name, serving size and units. A gallon of sweet tea and a regular cup
+        share a recipe name but represent very different amounts. For chicken,
+        check whether the row covers a single finger or a complete meal.
+      </p>
+      <p>
+        Our December comparison covered {nutritionItems.length} entries. For
+        each matched serving we checked calories, total fat, saturated fat,
+        trans fat, cholesterol, sodium, carbohydrates, fiber, sugar, protein and
+        the allergen code. A match confirms that we transcribed that edition of
+        the guide correctly. It can’t tell you how much a particular piece of
+        chicken weighs.
+      </p>
+      <p>
+        For a second check, try{" "}
+        <Link href="/?chicken-finger=2#calculator">two individual fingers</Link>
+        . At 12 g of protein each, the total should be 24 g. If the single
+        serving matches the source but the total looks wrong, include the
+        quantity in your{" "}
+        <Link href="/contact-us#calculator-help">calculator report</Link>.
+      </p>
       <h2 id="corrections">Reviews and corrections</h2>
       <p>
         In December 2026, we compared the existing records with the August guide

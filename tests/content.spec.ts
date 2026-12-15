@@ -34,7 +34,9 @@ test("Both guides are available without JavaScript", async ({
   const page = await browser.newPage({ baseURL, javaScriptEnabled: false });
   for (const path of ["/raising-canes-menu", "/allergen-menu"]) {
     await page.goto(path);
-    await expect(page.locator(".field-guide h2")).toHaveCount(4);
+    await expect(page.locator(".field-guide h2")).toHaveCount(
+      path === "/raising-canes-menu" ? 7 : 4,
+    );
     for (const width of [320, 390, 768, 980, 1280]) {
       await page.setViewportSize({ width, height: 860 });
       expect(
@@ -43,4 +45,20 @@ test("Both guides are available without JavaScript", async ({
     }
   }
   await page.close();
+});
+
+test("Menu comparisons use sample prices and full pours", async ({ page }) => {
+  await page.goto("/raising-canes-menu");
+  await expect(page.locator("#protein-value")).toContainText("5.15 g");
+  await expect(page.locator("#box-extras")).toContainText("$12.34");
+  await page.getByRole("button", { name: "Chicago" }).click();
+  await expect(page.locator("#box-extras")).toContainText("$13.14");
+  await page
+    .locator("#gallon-prices")
+    .getByRole("button", { name: "12 oz" })
+    .click();
+  await expect(page.locator("#gallon-prices")).toContainText("10 full glasses");
+  await expect(page.locator("#gallon-prices")).toContainText("$0.70");
+  await page.locator("#box-extras a").first().click();
+  await expect(page.locator(".totals")).toContainText("1,460");
 });

@@ -408,3 +408,26 @@
     animation: none !important;
   }
 }
+
+.pm-equation {
+  display: block;
+  margin-top: 4px;
+  color: #66594a;
+  font-weight: 500;
+}
+.pm .pm-pours button {
+  flex: 1;
+  min-height: 44px;
+  background: #faecd6;
+  border-radius: 14px;
+  text-decoration: none;
+  color: #73321a;
+}
+.pm .pm-pours button[aria-pressed="true"] {
+  background: #a42c1d;
+  color: white;
+  box-shadow: 0 5px 12px #94241230;
+}
+.pm #box-extras article a {
+  margin-top: auto;
+}

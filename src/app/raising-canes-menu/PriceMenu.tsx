@@ -146,7 +146,10 @@ export default function PriceMenu() {
           ["city-prices", "Compare stores"],
           ["budget-orders", "Meal budgets"],
           ["combo-value", "Combo value"],
+          ["protein-value", "Protein per dollar"],
+          ["box-extras", "Box extras"],
           ["party-budget", "Group orders"],
+          ["gallon-prices", "Cost per glass"],
         ].map(([id, name]) => (
           <a key={id} href={"#" + id}>
             {name}

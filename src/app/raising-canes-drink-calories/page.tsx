@@ -188,6 +188,57 @@ export default function Drinks() {
         </Link>
         .
       </p>
+      <h2 id="kids-drinks">How do kids’ drinks change the Kids Combo total?</h2>
+      <p>
+        Start with the standard 640-calorie Kids Combo entry. The juice pouch,
+        milk box and fountain cup are different sizes. Match the container you
+        received before selecting a drink. Availability varies by restaurant.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Drink</th>
+            <th scope="col">Drink sugar</th>
+            <th scope="col">Meal kcal</th>
+          </tr>
+        </thead>
+        <tbody>
+          {[
+            "apple-juice-drink-pouch",
+            "milk-1-box",
+            "sweet-tea-kids",
+            "lemonade-kids",
+          ]
+            .map(menuItem)
+            .map((drink) => (
+              <tr key={drink.id}>
+                <th scope="row">
+                  <Link
+                    prefetch={false}
+                    href={"/?kids-combo=1&" + drink.id + "=1#calculator"}
+                  >
+                    {drink.name}
+                  </Link>
+                  <small>{drink.serving}</small>
+                </th>
+                <td>{drink.sugar} g</td>
+                <td>{menuItem("kids-combo").calories + drink.calories}</td>
+              </tr>
+            ))}
+        </tbody>
+      </table>
+      <p>
+        The 6 fl oz juice pouch is half the volume of the 12 fl oz lemonade. Two
+        pouches would supply 70 calories and 16 g of sugar at the same volume as
+        one lemonade, which has 160 calories and 40 g. The sugar column shows
+        total sugar in the drink only.
+      </p>
+      <p>
+        If your order matches the Louisville or Maryland entry in the{" "}
+        <Link href="/#calculator">calculator</Link>, check that bundle’s
+        contents before adding a separate beverage. The table uses only the
+        standard combo.
+      </p>
     </Article>
   );
 }

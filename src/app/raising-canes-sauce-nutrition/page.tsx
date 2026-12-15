@@ -177,6 +177,47 @@ export default function Sauce() {
         a whole dipping cup for a sandwich ordered without sauce would assume a
         portion the menu doesn’t specify.
       </p>
+      <h2 id="dip-comparison">Cane’s Sauce vs. honey mustard vs. ketchup</h2>
+      <p>
+        For three individual fingers, the chicken contributes 390 calories. The
+        table adds one published serving of each condiment. Package sizes
+        differ, so these totals answer what happens when you use one whole
+        container of each option.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Dip with 3 fingers</th>
+            <th scope="col">Meal kcal</th>
+            <th scope="col">Meal sodium</th>
+          </tr>
+        </thead>
+        <tbody>
+          {["canes-sauce", "honey-mustard", "ketchup"]
+            .map(menuItem)
+            .map((dip) => (
+              <tr key={dip.id}>
+                <th scope="row">
+                  <Link
+                    prefetch={false}
+                    href={"/?chicken-finger=3&" + dip.id + "=1#calculator"}
+                  >
+                    {dip.name}
+                  </Link>
+                  <small>{dip.serving}</small>
+                </th>
+                <td>{390 + dip.calories}</td>
+                <td>{n(690 + toNumber(dip.sodium))} mg</td>
+              </tr>
+            ))}
+        </tbody>
+      </table>
+      <p>
+        Honey mustard brings the meal down by 50 calories and 330 mg sodium
+        compared with Cane’s Sauce, but the dip contains 13 g of sugar versus 4
+        g. One ketchup pack has 250 mg sodium. Using two brings the ketchup
+        alone to 500 mg, close to the 570 mg in one Cane’s Sauce.
+      </p>
     </Article>
   );
 }

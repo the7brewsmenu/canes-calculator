@@ -62,3 +62,34 @@ test("Every guide has article metadata, section links and working tools", async 
     }
   }
 });
+test("Guide examples open the matching meal and fit small screens", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  for (const [path, selector, kcal] of [
+    ["/blog", "#meal-examples a", "580"],
+    ["/blog", "#meal-examples article:nth-child(2) a", "1,340"],
+    [
+      "/raising-canes-sauce-nutrition",
+      "#dip-comparison ~ table tbody tr:nth-child(2) a",
+      "530",
+    ],
+    [
+      "/raising-canes-drink-calories",
+      "#kids-drinks ~ table tbody tr:first-child a",
+      "675",
+    ],
+    [
+      "/does-raising-canes-have-macaroni-and-cheese",
+      "a[href*='texas-toast=2'][href*='crinkle-cut-fries']",
+      "720",
+    ],
+  ]) {
+    await page.goto(path);
+    await expect
+      .poll(() => page.evaluate(() => document.documentElement.scrollWidth))
+      .toBe(320);
+    await page.locator(selector).first().click();
+    await expect(page.locator(".totals")).toContainText(kcal);
+  }
+});

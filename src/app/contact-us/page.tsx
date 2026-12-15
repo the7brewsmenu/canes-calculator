@@ -42,6 +42,38 @@ export default function Page() {
         <Link href="/raising-canes-menu#city-prices">comparison table</Link>{" "}
         uses dated examples. Please omit personal details and order numbers.
       </p>
+      <h2 id="calculator-help">Troubleshooting a meal or shared link</h2>
+      <p>
+        If a total looks wrong, open{" "}
+        <Link href="/?chicken-finger=1#calculator">one chicken finger</Link> in
+        a new tab. The starting total should be 130 calories. Set the quantity
+        to two and check for 260. Keeping the original tab open lets you compare
+        the two meals without losing your selections.
+      </p>
+      <ul>
+        <li>
+          <strong>A shared meal opens empty.</strong> Check whether the copied
+          address includes the question mark and item quantities. A link ending
+          in just <code>#calculator</code> takes you to the tool without
+          specifying a meal.
+        </li>
+        <li>
+          <strong>The total looks too high.</strong> Look for sides or sauce
+          added separately to a combo that already includes them. Check the
+          quantity beside each entry.
+        </li>
+        <li>
+          <strong>The price is missing.</strong> Look for a unit price field in{" "}
+          <Link href="/raising-canes-menu#estimate">My estimate</Link>. Enter
+          the price of one item, even if you ordered several.
+        </li>
+      </ul>
+      <p>
+        If the problem continues, select “Website issue” in the{" "}
+        <a href="#email">email draft</a>. A short example such as “I changed one
+        finger to two, but the total stayed at 130” helps us repeat the steps
+        without needing your full meal link.
+      </p>
       <h2 id="restaurant">Orders, refunds and ingredients</h2>
       <p>
         We can’t see restaurant transactions, modify pickup orders or issue
