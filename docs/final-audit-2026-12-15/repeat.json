@@ -1,0 +1,119 @@
+{
+  "report": [
+    {
+      "path": "/",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 1156,
+          "shift": 0,
+          "kb": 460,
+          "requests": 25
+        },
+        {
+          "width": 1440,
+          "lcp": 600,
+          "shift": 0.0004,
+          "kb": 460,
+          "requests": 25
+        }
+      ]
+    },
+    {
+      "path": "/combo-comparison",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 204,
+          "shift": 0,
+          "kb": 274,
+          "requests": 22
+        },
+        {
+          "width": 1440,
+          "lcp": 312,
+          "shift": 0.0011,
+          "kb": 321,
+          "requests": 26
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 296,
+          "shift": 0,
+          "kb": 460,
+          "requests": 25
+        },
+        {
+          "width": 1440,
+          "lcp": 348,
+          "shift": 0.0004,
+          "kb": 460,
+          "requests": 25
+        }
+      ]
+    },
+    {
+      "path": "/combo-comparison",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 192,
+          "shift": 0,
+          "kb": 274,
+          "requests": 22
+        },
+        {
+          "width": 1440,
+          "lcp": 316,
+          "shift": 0.0011,
+          "kb": 321,
+          "requests": 26
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 480,
+          "shift": 0,
+          "kb": 460,
+          "requests": 25
+        },
+        {
+          "width": 1440,
+          "lcp": 436,
+          "shift": 0,
+          "kb": 460,
+          "requests": 25
+        }
+      ]
+    },
+    {
+      "path": "/combo-comparison",
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 196,
+          "shift": 0,
+          "kb": 274,
+          "requests": 22
+        },
+        {
+          "width": 1440,
+          "lcp": 296,
+          "shift": 0.0011,
+          "kb": 321,
+          "requests": 26
+        }
+      ]
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,3 @@
+Guide SHA256 fe16c31a45ed75a07fd9a4ac3462a511a1ce4672d58f6d1f7041fd5067c30055
+Rows 117 Nutrient and allergen fields 1287
+Differences 0

@@ -1,42 +1,145 @@
-import { SiteFooter, SiteHeader } from "@/components/SiteChrome";
+import { Children, isValidElement, type ReactNode } from "react";
+import Link from "next/link";
+import type { Metadata } from "next";
+import {
+  ArrowUpRight,
+  BookOpenCheck,
+  Mail,
+  ShieldCheck,
+  Scale,
+  TriangleAlert,
+  ArrowUp,
+} from "lucide-react";
+import { SiteFooter, SiteHeader } from "./SiteChrome";
+import { Crumbs } from "./Guide";
+import { infoPages, type InfoPage } from "@/data/siteInfo";
+import "./site-info.css";
 
-type LegalPageProps = {
-  eyebrow: string;
-  title: string;
-  intro: string;
-  updated?: string;
-  children: React.ReactNode;
+const icons = {
+  "about-us": BookOpenCheck,
+  "contact-us": Mail,
+  "privacy-policy": ShieldCheck,
+  disclaimer: TriangleAlert,
+  "terms-and-conditions": Scale,
 };
-
+export function infoMeta(
+  page: InfoPage,
+  title: string,
+  description: string,
+): Metadata {
+  return {
+    title,
+    description,
+    alternates: { canonical: "/" + page },
+    openGraph: {
+      title,
+      description,
+      url: "/" + page,
+      siteName: "Cane’s Calc",
+      type: "website",
+      images: ["/food/box.webp"],
+    },
+  };
+}
 export function LegalPage({
-  eyebrow,
-  title,
+  page,
   intro,
-  updated = "Updated 2026",
   children,
-}: LegalPageProps) {
+}: {
+  page: InfoPage;
+  intro: string;
+  children: ReactNode;
+}) {
+  const current = infoPages[page],
+    Icon = icons[page],
+    path = "/" + page;
+  const sections = Children.toArray(children).flatMap((el) =>
+    isValidElement<{ id: string; children: ReactNode }>(el) && el.type === "h2"
+      ? [el.props]
+      : [],
+  );
   return (
-    <main className="min-h-screen bg-[#f4f1ea] text-[#151515]">
+    <>
       <SiteHeader />
-      <section className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="border border-black/10 bg-[#151515] p-5 text-white shadow-xl shadow-black/10 sm:p-8">
-          <p className="w-fit bg-[#d71920] px-3 py-1 text-xs font-black uppercase">
-            {eyebrow}
-          </p>
-          <h1 className="mt-4 text-4xl font-black leading-tight sm:text-5xl">
-            {title}
-          </h1>
-          <p className="mt-4 max-w-3xl text-base leading-8 text-white/70">
-            {intro}
-          </p>
-          <p className="mt-4 text-sm font-bold text-white/50">{updated}</p>
+      <main className="wrap guide-page site-info" id="main" data-info={page}>
+        <Crumbs title={current.title} path={path} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": current.type,
+              name: current.title,
+              description: intro,
+              url: "https://canesnutritioncalculator.us" + path,
+              dateModified: "2026-12-15",
+              inLanguage: "en-US",
+              isPartOf: {
+                "@type": "WebSite",
+                name: "Cane’s Calc",
+                url: "https://canesnutritioncalculator.us/",
+              },
+            }),
+          }}
+        />
+        <header className="info-hero">
+          <div>
+            <p className="eyebrow">
+              <span className="checks" />
+              {current.topic}
+            </p>
+            <h1>{current.title}</h1>
+            <p>{intro}</p>
+            <small>
+              Updated <time dateTime="2026-12-15">December 15, 2026</time>
+            </small>
+          </div>
+          <div className="info-mark" aria-hidden="true">
+            <Icon strokeWidth={1.55} />
+          </div>
+        </header>
+        <div className="info-body">
+          <nav aria-label="On this page" className="info-index surface">
+            <strong>On this page</strong>
+            {sections.map(({ id, children }, i) => (
+              <a key={id} href={"#" + id}>
+                <span>{String(i + 1).padStart(2, "0")}</span>
+                {children}
+              </a>
+            ))}
+          </nav>
+          <article className="page-body surface legal-content">
+            {children}
+            <a href="#main" className="info-up">
+              Back to top <ArrowUp size={15} />
+            </a>
+          </article>
         </div>
-
-        <article className="legal-content mt-6 border border-black/10 bg-white p-5 shadow-xl shadow-black/5 sm:p-8">
-          {children}
-        </article>
-      </section>
+        <nav aria-label="More site information" className="info-links">
+          {(Object.keys(infoPages) as InfoPage[])
+            .filter((key) => key !== page)
+            .map((key) => {
+              const item = infoPages[key],
+                Symbol = icons[key];
+              return (
+                <Link
+                  prefetch={false}
+                  className="surface"
+                  href={"/" + key}
+                  key={key}
+                >
+                  <Symbol size={23} />
+                  <strong>
+                    {item.label}
+                    <ArrowUpRight size={16} />
+                  </strong>
+                  <span>{item.summary}</span>
+                </Link>
+              );
+            })}
+        </nav>
+      </main>
       <SiteFooter />
-    </main>
+    </>
   );
 }

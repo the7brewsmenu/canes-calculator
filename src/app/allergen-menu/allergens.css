@@ -1,0 +1,458 @@
+.allergy {
+  --line: 1px solid var(--edge);
+}
+.allergy h2,
+.allergy h3 {
+  font-weight: 820;
+  letter-spacing: -0.045em;
+  line-height: 1.12;
+}
+.allergy h2 {
+  font-size: clamp(28px, 3vw, 42px);
+}
+.allergy h3 {
+  font-size: 25px;
+}
+.allergy .page-head {
+  margin: 28px 0;
+}
+.al-model {
+  flex: 0 0 35%;
+  min-width: 0;
+}
+.al-model .model button {
+  top: auto;
+  bottom: 0;
+  left: 0;
+  right: auto;
+}
+.al-model .model {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  margin: 0;
+}
+.al-actions,
+.al-source nav,
+.al-title,
+.al-fields,
+.al-fields label,
+.al-chips,
+.al-count,
+.al-picked,
+.al-tags,
+.allergy summary,
+.al-title a,
+.al-actions a,
+.al-picked button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.al-actions,
+.al-source nav,
+.al-chips,
+.al-picked,
+.al-tags,
+.al-title {
+  flex-wrap: wrap;
+}
+.al-actions,
+.al-source nav {
+  margin-top: 20px;
+}
+.al-actions a,
+.al-title a,
+.al-chips button,
+.al-picked button,
+.al-empty button {
+  font-size: 14px;
+  font-weight: 720;
+  background: white;
+  border: var(--line);
+  border-radius: 50px;
+  padding: 11px 17px;
+  transition: 0.2s;
+}
+.al-actions a:first-child,
+.al-chips [aria-pressed="true"],
+.al-group button[aria-pressed="true"] {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+}
+.al-actions a:hover,
+.al-title a:hover,
+.al-chips button:hover,
+.al-group button:hover,
+.al-picked button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #50290a18;
+  border-color: var(--red);
+}
+.al-warning,
+.al-ask,
+.al-limit {
+  background: #fff0d7;
+  color: #63350b;
+  border-radius: 20px;
+}
+.al-warning {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 20px 25px;
+  line-height: 1.65;
+  border: 1px solid #f5d4a1;
+}
+.allergy svg {
+  flex-shrink: 0;
+}
+.al-warning a,
+.al-ask a,
+.al-review a,
+.al-source a,
+.al-faq a,
+.al-count button,
+.al-clear {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.al-title,
+.al-count,
+.al-faq summary {
+  justify-content: space-between;
+}
+#finder,
+.al-faq,
+.al-source {
+  margin-top: 48px;
+}
+.al-layout,
+.al-faq {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(290px, 1fr);
+  gap: 24px;
+  margin-top: 22px;
+  align-items: start;
+}
+.al-layout aside {
+  position: sticky;
+  top: 18px;
+  max-height: calc(100dvh - 36px);
+  overflow: auto;
+  border-radius: 24px;
+}
+.al-panel {
+  overflow: hidden;
+}
+.al-controls,
+.al-review,
+.al-ask,
+.al-empty,
+.al-source {
+  padding: clamp(16px, 2vw, 29px);
+}
+.al-fields label,
+.al-fields select {
+  min-width: 0;
+  padding: 0 14px;
+  border: 1px solid #ddd6cb;
+  border-radius: 13px;
+  background: var(--paper);
+  font-size: 15px;
+  height: 49px;
+}
+.al-fields label {
+  flex: 1;
+}
+.al-fields input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  font-size: 16px;
+}
+.al-controls p,
+.al-count,
+.al-empty p,
+.al-source p,
+.al-review p:not(.eyebrow),
+.al-ask p,
+.al-faq details p {
+  font-size: 15px;
+  line-height: 1.65;
+  margin-top: 14px;
+  color: #554f47;
+}
+.al-chips {
+  gap: 6px;
+  margin-top: 12px;
+}
+.al-chips button {
+  padding: 9px 14px;
+}
+.al-count button,
+.al-faq a,
+.al-source a,
+.al-clear {
+  color: #af2817;
+}
+.al-controls .al-limit {
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  color: #63350b;
+}
+.allergy summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 770;
+}
+.allergy summary::-webkit-details-marker {
+  display: none;
+}
+.al-group summary {
+  padding: 15px 20px;
+  background: #f5f2eb;
+  border-top: var(--line);
+}
+.al-group summary small {
+  margin-left: auto;
+  background: white;
+  padding: 2px 9px;
+  border-radius: 15px;
+}
+.allergy summary svg {
+  transition: transform 0.22s;
+}
+.al-group:not([open]) svg {
+  transform: rotate(-90deg);
+}
+.al-group table {
+  width: 100%;
+  table-layout: fixed;
+  text-align: left;
+  font-size: 14px;
+}
+.al-group :is(th, td) {
+  padding: 14px 7px;
+  border-top: var(--line);
+  overflow-wrap: anywhere;
+}
+.al-group th:first-child {
+  width: 42%;
+  padding-left: 22px;
+}
+.al-group tr > :last-child {
+  width: 65px;
+  text-align: center;
+}
+.al-group thead {
+  font-size: 12px;
+  color: #645e56;
+}
+.al-group tbody tr:hover {
+  background: #fffbf5;
+}
+.al-group th small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+  margin-top: 3px;
+}
+.al-group button {
+  width: 40px;
+  height: 40px;
+  display: inline-grid;
+  place-items: center;
+  border: var(--line);
+  border-radius: 50%;
+  transition: 0.2s;
+  color: var(--red);
+}
+.al-tags {
+  gap: 4px;
+  color: #675f53;
+  font-size: 13px;
+}
+.al-tags span {
+  background: #f5f1eb;
+  padding: 3px 8px;
+  border-radius: 8px;
+  color: var(--ink);
+  font-weight: 620;
+}
+.al-tags [data-match="true"] {
+  background: #ffe1d8;
+  color: #962317;
+}
+.al-oil {
+  display: block;
+  color: #904400;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+.al-review {
+  background:
+    radial-gradient(ellipse at 100% 0, #693023, transparent 55%), #26231f;
+  color: white;
+  border-radius: 24px;
+}
+.al-review .eyebrow,
+.al-review a,
+.al-review .al-clear {
+  color: #ffc3a2;
+}
+.al-review p:not(.eyebrow) {
+  color: #f4ebe1;
+}
+.al-review .al-caution {
+  border-top: 1px solid #ffffff36;
+  padding-top: 14px;
+  font-size: 14px !important;
+}
+.al-review a,
+.al-clear,
+.al-ask a,
+.al-review h4,
+.al-picked,
+.al-empty button {
+  display: inline-flex;
+  margin-top: 16px;
+  font-size: 14px;
+}
+.al-picked {
+  gap: 6px;
+}
+.al-picked button {
+  font-size: 13px;
+  padding: 8px 11px;
+  color: var(--ink);
+  text-align: left;
+}
+.al-review h4 {
+  font-weight: 720;
+}
+.al-review dl div {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 8px;
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ffffff26;
+}
+.al-review dt {
+  color: #ffd29c;
+  font-weight: 700;
+}
+.al-review .al-risk {
+  background: #fff0d7;
+  color: #63350b !important;
+  border-radius: 10px;
+  padding: 10px;
+  font-weight: 650;
+}
+.al-ask {
+  margin-top: 15px;
+}
+.al-faq {
+  grid-template-columns: 1fr 1.8fr;
+  margin-top: 56px;
+}
+.al-faq details {
+  border-bottom: var(--line);
+  padding: 19px 0;
+}
+.al-faq details:first-child {
+  border-top: var(--line);
+}
+.al-faq details[open] svg {
+  transform: rotate(45deg);
+}
+.al-source nav {
+  gap: 16px;
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .al-layout,
+  .al-faq {
+    grid-template-columns: 1fr;
+  }
+  .al-layout aside {
+    position: static;
+    max-height: none;
+  }
+  .allergy .page-head {
+    display: grid;
+    grid-template-columns: 1fr 32%;
+    gap: 12px;
+  }
+}
+@media (max-width: 660px) {
+  .allergy .page-head {
+    display: block;
+    margin: 23px 0;
+  }
+  .al-model {
+    width: 235px;
+    margin: 12px auto 0;
+  }
+  .allergy .page-head h1 {
+    font-size: 43px;
+  }
+  .allergy .page-head p:not(.eyebrow) {
+    font-size: 16px;
+  }
+  .al-actions a,
+  .al-title a {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+  .al-warning {
+    font-size: 14px;
+    align-items: flex-start;
+    padding: 16px;
+    gap: 10px;
+  }
+  .al-fields {
+    display: grid;
+    grid-template-columns: 100%;
+  }
+  .al-chips button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .al-group table {
+    font-size: 13px;
+  }
+  .al-group tr > :last-child {
+    width: 50px;
+  }
+  .al-group th:first-child {
+    width: 39%;
+    padding-left: 11px;
+  }
+  .al-group :is(th, td) {
+    padding: 11px 4px;
+  }
+  .al-tags span {
+    font-size: 12px;
+    padding: 3px 6px;
+  }
+  .al-group summary {
+    padding: 13px;
+  }
+  .al-layout {
+    margin-top: 14px;
+  }
+  #finder {
+    margin-top: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .allergy * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

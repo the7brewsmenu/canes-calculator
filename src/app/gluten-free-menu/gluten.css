@@ -1,0 +1,459 @@
+.gluten {
+  --forest: #174c40;
+}
+.gluten h2,
+.gluten h3 {
+  font-weight: 820;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+.gluten h2 {
+  font-size: clamp(29px, 3vw, 41px);
+}
+.gluten h3 {
+  font-size: clamp(24px, 2.3vw, 32px);
+}
+.gluten .page-head {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  margin: 32px 0;
+}
+.gluten .page-head nav,
+.gf-source nav,
+.gf-warning,
+.gf-faq summary,
+.gf-note li,
+.gluten .page-head nav a,
+.gluten .sauce-model button,
+.gf-add,
+.gf-copy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.gluten .page-head nav,
+.gf-source nav {
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.gluten .page-head nav a,
+.gf-add,
+.gf-copy,
+.gluten .sauce-model button {
+  border-radius: 35px;
+  padding: 13px 19px;
+  font-weight: 730;
+  font-size: 14px;
+  background: white;
+  border: 1px solid var(--edge);
+  justify-content: center;
+  transition: transform 0.2s;
+}
+.gluten .page-head nav a:first-child,
+.gf-add {
+  background: var(--red);
+  color: white;
+}
+.gf-still {
+  position: relative;
+  aspect-ratio: 1.56;
+  background: radial-gradient(ellipse at 52% 55%, #ffe2a5, transparent 68%);
+  isolation: isolate;
+}
+.gf-still > img {
+  position: absolute;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 9px #7e3a1a2e);
+}
+.gf-still > img:first-child {
+  width: 54%;
+  left: 0;
+  top: 18%;
+  height: 64%;
+  transform: rotate(-7deg);
+}
+.gf-still > img:nth-child(2) {
+  height: 86%;
+  width: 46%;
+  right: 2%;
+  top: 0;
+  transform: rotate(8deg);
+}
+.gluten .sauce-model {
+  position: absolute;
+  width: 41%;
+  aspect-ratio: 4/3;
+  bottom: 14%;
+  left: 31%;
+  margin: 0;
+}
+.gluten .sauce-model canvas,
+.gluten .sauce-model .meal-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 10px 7px #60201028);
+}
+.gluten .sauce-model button {
+  position: absolute;
+  top: 100%;
+  width: max-content;
+  left: 50%;
+  translate: -50%;
+  font-size: 12px;
+  padding: 8px 13px;
+  box-shadow: var(--shadow);
+}
+.gf-warning {
+  background: #fff0d8;
+  border: 1px solid #f6dbac;
+  color: #613708;
+  line-height: 1.6;
+  padding: 19px 24px;
+  border-radius: 19px;
+}
+.gf-warning svg,
+.gf-faq svg {
+  flex: none;
+}
+.gf-warning strong {
+  margin-right: 8px;
+}
+.gluten #check,
+.gf-faq,
+.gf-source {
+  margin-top: 48px;
+}
+.gf-intro,
+.gf-faq details p,
+.gf-source p,
+.gf-result p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #514c44;
+  margin-top: 13px;
+}
+.gf-picks,
+.gf-grid,
+.gf-fields,
+.gf-faq {
+  display: grid;
+  gap: 15px;
+  margin-top: 22px;
+}
+.gf-picks {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.gf-picks button {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 8px;
+  align-items: center;
+  text-align: left;
+  padding: 12px 9px;
+  background: white;
+  border: 1px solid var(--edge);
+  box-shadow: var(--shadow);
+  border-radius: 19px;
+  font-size: 15px;
+  font-weight: 750;
+  transition: 0.2s;
+}
+.gf-picks button[aria-pressed="true"] {
+  border-color: var(--forest);
+  box-shadow: inset 0 0 0 1px var(--forest);
+  background: #f0f7ef;
+}
+.gf-picks img,
+.gf-picks svg {
+  height: 62px;
+  object-fit: contain;
+  justify-self: center;
+  filter: drop-shadow(0 6px 4px #752c0a18);
+}
+.gf-picks svg {
+  color: #975a0d;
+}
+.gluten :is(button, .page-head a):hover {
+  transform: translateY(-2px);
+}
+.gluten [data-g] {
+  display: table;
+  margin-top: 6px;
+  color: #604d37;
+  background: #f0ece5;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-weight: 690;
+  font-size: 12px;
+}
+.gluten [data-g="0"] {
+  background: #d6efe0;
+  color: #134936;
+}
+.gluten [data-g="1"] {
+  background: #ffedba;
+  color: #784000;
+}
+.gluten [data-g="2"] {
+  background: #ffe6db;
+  color: #972919;
+}
+.gf-grid {
+  grid-template-columns: minmax(0, 1.28fr) minmax(0, 1fr);
+  gap: 22px;
+}
+.gf-tool,
+.gf-note,
+.gf-source {
+  padding: clamp(18px, 2.4vw, 34px);
+  border-radius: 24px;
+}
+.gf-fields {
+  grid-template-columns: 2fr 3fr;
+  margin-top: 0;
+}
+.gf-fields label {
+  font-size: 14px;
+  font-weight: 720;
+  min-width: 0;
+}
+.gf-fields select {
+  display: block;
+  margin-top: 7px;
+  width: 100%;
+  height: 48px;
+  border: 1px solid #ded6cb;
+  background: var(--paper);
+  font-size: 16px;
+  font-weight: 520;
+  padding: 0 10px;
+  border-radius: 12px;
+  text-overflow: ellipsis;
+}
+.gf-result {
+  border-top: 1px solid var(--edge);
+  margin: 24px 0;
+  padding-top: 18px;
+  animation: arrive 0.35s ease;
+}
+.gf-result h3 {
+  margin-top: 10px;
+}
+.gf-result dl {
+  display: flex;
+  gap: 30px;
+  margin-top: 22px;
+  font-size: 15px;
+  flex-wrap: wrap;
+}
+.gf-result dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.gf-result dd {
+  font-weight: 700;
+  margin-top: 4px;
+}
+.gf-note {
+  background:
+    radial-gradient(ellipse at 100% 0, #27624e, transparent 70%), #102f29;
+  color: white;
+  box-shadow: var(--shadow);
+}
+.gf-note .eyebrow {
+  color: #fed1ab;
+}
+.gf-note blockquote {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 20px 0;
+  border-left: 3px solid #ffc27e;
+  padding-left: 16px;
+}
+.gf-note p:last-child,
+.gf-note [role="status"]:not(:empty) {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d8e9de;
+  margin-top: 16px;
+}
+.gf-copy {
+  color: var(--forest);
+}
+.gf-note li {
+  font-size: 14px;
+  justify-content: space-between;
+  padding: 11px 0;
+  border-bottom: 1px solid #ffffff30;
+}
+.gf-note li button {
+  text-align: left;
+  text-decoration: underline;
+}
+.gf-note li span {
+  color: #ffdaac;
+  text-align: right;
+}
+.gf-faq {
+  grid-template-columns: 1fr 1.8fr;
+}
+.gf-faq details {
+  border-bottom: 1px solid var(--edge);
+  padding: 18px 0;
+}
+.gf-faq summary {
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 750;
+  list-style: none;
+}
+.gf-faq details[open] svg {
+  transform: rotate(45deg);
+}
+.gf-faq a,
+.gf-source a {
+  font-weight: 700;
+  text-decoration: underline;
+  color: #a42a19;
+  text-underline-offset: 3px;
+}
+.gf-source nav {
+  gap: 18px;
+  font-size: 14px;
+}
+@media (max-width: 1050px) {
+  .gf-picks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gf-fields {
+    grid-template-columns: 100%;
+  }
+}
+@media (max-width: 820px) {
+  .gf-grid,
+  .gf-faq {
+    grid-template-columns: 100%;
+  }
+  .gluten .page-head {
+    grid-template-columns: 1.3fr 1fr;
+    gap: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .gluten .page-head {
+    display: block;
+    margin: 24px 0;
+  }
+  .gluten .page-head h1 {
+    font-size: 42px;
+  }
+  .gluten .page-head p:not(.eyebrow) {
+    font-size: 16px;
+  }
+  .gf-still {
+    width: min(260px, 100%);
+    margin: 14px auto 38px;
+  }
+  .gluten .page-head nav a {
+    padding: 11px 12px;
+    font-size: 13px;
+  }
+  .gf-warning {
+    padding: 15px;
+    font-size: 14px;
+    align-items: flex-start;
+  }
+  .gf-warning strong {
+    display: block;
+  }
+  .gluten #check {
+    margin-top: 32px;
+  }
+  .gf-picks {
+    gap: 9px;
+  }
+  .gf-picks button {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    text-align: center;
+    font-size: 14px;
+    padding: 11px 4px;
+  }
+  .gluten .gf-picks small {
+    margin: 5px auto 0;
+    font-size: 11px;
+  }
+  .gf-picks img,
+  .gf-picks svg {
+    height: 53px;
+  }
+  .gf-result dl {
+    gap: 14px;
+  }
+  .gf-note blockquote {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gluten * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.gf-reading .fg-cards img {
+  width: 100%;
+  height: 114px;
+  object-fit: contain;
+  background: radial-gradient(#ffe2ac, #fff7e9);
+  border-radius: 16px;
+  margin-bottom: 18px;
+  padding: 6px;
+}
+.gf-reading .fg-cards a {
+  margin-top: auto;
+  font-size: 15px;
+}
+.gf-reading .fg-list a {
+  color: var(--forest);
+}
+.gf-reading .fg-list span {
+  color: var(--forest);
+}
+.gf-reading .fg-dark {
+  background:
+    radial-gradient(ellipse at 100% 0, #27624e, transparent 70%), #102f29;
+}
+.gf-reading .fg-caption {
+  background: #e6efe6;
+  color: #194939;
+}
+.gf-reading .fg-caption a {
+  color: inherit;
+}
+.gf-reading .gf-evidence {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-top: 16px;
+  color: var(--muted);
+}
+#gluten-swaps .fg-list {
+  margin-top: 22px;
+}
+#gluten-swaps .fg-list > div {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+}
+#gluten-swaps .fg-list p {
+  margin: 0;
+}
+@media (max-width: 680px) {
+  #gluten-swaps .fg-list > div {
+    grid-template-columns: 100%;
+    gap: 9px;
+  }
+}

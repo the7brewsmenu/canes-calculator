@@ -1,0 +1,236 @@
+.fg-nav {
+  margin: 18px 0 0;
+}
+.field-guide {
+  margin: 52px 0;
+}
+.field-guide section + section {
+  margin-top: 56px;
+}
+.field-guide h2 {
+  max-width: 860px;
+  text-wrap: balance;
+}
+.field-guide h3 {
+  font-size: 21px;
+  letter-spacing: -0.034em;
+  line-height: 1.22;
+}
+.field-guide section p:not(.eyebrow),
+.pm .field-guide section p:not(.eyebrow) {
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 12px;
+  color: #514c44;
+  max-width: 86ch;
+}
+.field-guide a,
+.field-guide button {
+  color: #ac2c1b;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 700;
+}
+.fg-cards,
+.fg-dark ol,
+.fg-pair {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 19px;
+  margin-top: 22px;
+}
+.fg-cards article,
+.fg-list {
+  padding: clamp(18px, 2.15vw, 30px);
+}
+.fg-cards article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.fg-cards article p {
+  margin-bottom: 16px;
+}
+.fg-cards article button {
+  margin-top: auto;
+  min-height: 41px;
+  font-size: 15px;
+}
+.fg-code {
+  display: grid;
+  place-items: center;
+  background: #ffead9;
+  color: #982613;
+  border-radius: 13px;
+  width: 45px;
+  height: 45px;
+  font-weight: 850;
+  font-size: 19px;
+  margin-bottom: 17px;
+}
+.fg-caption {
+  padding: 19px 24px;
+  border-radius: 17px;
+  background: #faecd6;
+  color: #61370e;
+  line-height: 1.7;
+  margin-top: 18px;
+}
+.fg-pair {
+  grid-template-columns: 1.1fr 1fr;
+  gap: 5%;
+  align-items: center;
+}
+.fg-list img {
+  margin: 0 auto 12px;
+  filter: drop-shadow(0 7px 7px #92401424);
+}
+.fg-list > div {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 15px 0;
+}
+.fg-list > div + div,
+.fg-list h3 + div {
+  border-top: 1px dashed #ded7ca;
+}
+.fg-list > div span {
+  text-align: right;
+  color: #92301f;
+  font-weight: 650;
+}
+.fg-list h3 {
+  margin-bottom: 14px;
+}
+#dip-guide .fg-list {
+  margin-top: 20px;
+}
+#dip-guide .fg-list > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 16px;
+}
+#dip-guide .fg-list span {
+  text-align: left;
+}
+#dip-guide .fg-list p {
+  margin: 0;
+  font-size: 15px;
+}
+.fg-dark {
+  padding: clamp(22px, 3.5vw, 46px);
+  color: white;
+  background:
+    radial-gradient(ellipse at 95% 5%, #753223, transparent 60%), #27241e;
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+}
+.fg-dark .eyebrow,
+.field-guide .fg-dark a {
+  color: #ffc79d;
+}
+.fg-dark ol {
+  counter-reset: step;
+  gap: 26px;
+}
+.fg-dark li:before {
+  counter-increment: step;
+  content: counter(step, decimal-leading-zero);
+  display: block;
+  font: 800 36px var(--headline);
+  color: #ffd191;
+  border-top: 1px solid #ffffff40;
+  padding: 13px 0;
+}
+.field-guide section.fg-dark li p:not(.eyebrow),
+.pm .field-guide section.fg-dark li p:not(.eyebrow) {
+  color: #f4eee7;
+}
+.fg-price {
+  font: 800 44px var(--headline);
+  color: var(--red);
+  margin: 12px 0 4px;
+}
+.fg-cards small {
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--muted);
+}
+.fg-matrix {
+  overflow: hidden;
+  margin-top: 22px;
+}
+.fg-matrix table {
+  width: 100%;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.fg-matrix :is(td, th) {
+  padding: 15px 22px;
+  border-bottom: 1px solid var(--edge);
+}
+.fg-matrix tr th:first-child {
+  text-align: left;
+}
+.fg-matrix thead {
+  background: #29261f;
+  color: white;
+}
+.fg-matrix tbody [data-current="true"] {
+  background: #fff1df;
+  font-weight: 700;
+}
+.fg-matrix thead [data-current="true"] {
+  background: #a42c1d;
+}
+@media (max-width: 940px) {
+  .fg-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fg-dark ol,
+  .fg-pair {
+    grid-template-columns: 100%;
+    gap: 20px;
+  }
+  .fg-matrix :is(td, th) {
+    padding: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .fg-cards,
+  #dip-guide .fg-list > div {
+    grid-template-columns: 100%;
+    gap: 10px;
+  }
+  .fg-list > div {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .fg-list > div span {
+    text-align: left;
+  }
+  .fg-matrix :is(td, th) {
+    padding: 12px 4px;
+    font-size: clamp(11px, 3.3vw, 14px);
+  }
+  .fg-matrix tr th:first-child {
+    padding-left: 8px;
+  }
+  .fg-matrix table {
+    table-layout: fixed;
+  }
+  .fg-matrix tr > :first-child {
+    width: 31%;
+  }
+  .field-guide section + section {
+    margin-top: 36px;
+  }
+  .field-guide h3 {
+    font-size: 20px;
+  }
+  .fg-cards article p {
+    margin-bottom: 6px;
+  }
+}

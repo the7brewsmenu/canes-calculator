@@ -1,146 +1,115 @@
-import type { Metadata } from "next";
-import { LegalPage } from "@/components/LegalPage";
-
-export const metadata: Metadata = {
-  title: "Terms & Conditions | Cane's Nutrition Calculator",
-  description:
-    "Read the Terms and Conditions for using Cane's Nutrition Calculator, an independent fan-made Raising Cane's nutrition calculator.",
-  alternates: {
-    canonical: "/terms-and-conditions",
-  },
-};
-
-export default function TermsAndConditionsPage() {
+import Link from "next/link";
+import { LegalPage, infoMeta } from "@/components/LegalPage";
+import { contactEmail } from "@/data/siteInfo";
+const page = "terms-and-conditions";
+export const metadata = infoMeta(
+  page,
+  "Terms & Conditions | Cane’s Calc",
+  "Read the terms for using Cane’s Calc, sharing meal links, referencing original guides and using third-party restaurant services.",
+);
+export default function Page() {
   return (
     <LegalPage
-      eyebrow="Terms"
-      title="Terms & Conditions"
-      intro="These Terms & Conditions govern your use of Cane's Nutrition Calculator, including the nutrition calculator, allergen menu, nutrition facts tables, and related informational content."
+      page={page}
+      intro="These terms apply to the Cane’s Calc website, meal calculator, price estimates and guides. They explain what you can share, how to use the tools and where our responsibility ends."
     >
-      <h2>1. Acceptance of Terms</h2>
+      <h2 id="scope">Using Cane’s Calc</h2>
       <p>
-        By accessing or using Cane&apos;s Nutrition Calculator, you agree to these Terms
-        &amp; Conditions and all applicable laws. If you do not agree with these
-        terms, do not use the website.
+        By using this site, you agree to these terms. If you disagree, please
+        stop using the site. You may use the calculator and guides for personal,
+        noncommercial information.
       </p>
-
-      <h2>2. Independent Fan-Made Website</h2>
       <p>
-        Cane&apos;s Nutrition Calculator is an independent, fan-made website for nutrition
-        fans. The site is not affiliated with, endorsed by, sponsored by,
-        approved by, or officially connected to Raising Cane&apos;s Restaurants, LLC.
-        All restaurant names, menu item names, trademarks, and related brand
-        references belong to their respective owners.
+        Cane’s Calc is independent of Raising Cane’s. We don’t sell food, take
+        payment, handle restaurant accounts or arrange delivery. Our{" "}
+        <Link href="/about-us">About page</Link> describes the service and its
+        sources.
       </p>
-
-      <h2>3. Informational Use Only</h2>
+      <h2 id="results">Using and sharing results</h2>
       <p>
-        The website provides general informational content, nutrition calculator
-        tools, nutrition facts, calorie estimates, allergen code tables, and
-        menu comparisons. The content is not intended to replace official
-        restaurant information, professional nutrition advice, medical advice,
-        allergy advice, or dietary counseling.
+        You can compare meals, bookmark pages and share links to your
+        selections. A meal link records the items and quantities in its address.
+        Anyone with the link can view them. The same link may produce different
+        totals after a data correction.
       </p>
-
-      <h2>4. User Responsibilities</h2>
+      <p>
+        Confirm ingredients, preparation and prices directly with the restaurant
+        before making decisions that depend on them. The{" "}
+        <Link href="/disclaimer">Disclaimer</Link> explains the limits of
+        nutrition estimates and allergen codes. The tools do not provide medical
+        advice.
+      </p>
+      <h2 id="conduct">Acceptable use</h2>
       <ul>
-        <li>Use the website only for lawful purposes.</li>
-        <li>Do not misuse, scrape, attack, overload, or disrupt the website.</li>
-        <li>Do not rely on the website as your only source for allergy safety.</li>
-        <li>Verify important nutrition or allergen details with official sources.</li>
-        <li>Do not submit false, harmful, illegal, or abusive messages.</li>
+        <li>Use the website lawfully and respect the rights of others.</li>
+        <li>
+          Do not attempt unauthorized access, bypass service restrictions,
+          scrape the site or interfere with availability.
+        </li>
+        <li>
+          Do not send spam, abusive messages, harmful files or intentionally
+          misleading correction requests.
+        </li>
+        <li>
+          Do not present our estimates as official restaurant statements or
+          claim to represent us without permission.
+        </li>
       </ul>
-
-      <h2>5. Nutrition and Allergen Data</h2>
       <p>
-        Nutrition and allergen data is based on Raising Cane&apos;s information
-        provided for this project. Values may change over time and may vary by
-        location, supplier, preparation method, serving size, recipe update, or
-        limited-time menu availability. We do not guarantee that every value is
-        complete, current, or error-free.
+        We may restrict access to protect the service or respond to misuse,
+        suspected violations or unlawful activity.
       </p>
-
-      <h2>6. No Medical Advice</h2>
+      <h2 id="content">Content and attribution</h2>
       <p>
-        The website does not provide medical advice. If you have a food allergy,
-        medical condition, dietary restriction, or health concern, speak with a
-        qualified healthcare professional and verify ingredients directly with
-        the restaurant before ordering.
-      </p>
-
-      <h2>7. Intellectual Property</h2>
-      <p>
-        The original layout, page structure, calculator interface, written
-        content, and site design are owned by or licensed to the website
-        operator unless otherwise stated. Restaurant names, menu item names, and
-        trademarks referenced on the site belong to their respective owners.
+        Original writing, illustrations, code and design belong to their
+        respective owners. Restaurant names, trademarks and third-party
+        materials remain the property of their owners. Linking to a source does
+        not transfer rights in that material.
       </p>
       <p>
-        You may use the website for personal, non-commercial informational
-        purposes. You may not copy, republish, sell, or misuse the website
-        content in a way that violates applicable law or third-party rights.
+        When sharing a calculation, include the portion size, date and link so
+        others can check the assumptions. For permission to republish original
+        material beyond uses permitted by law,{" "}
+        <Link href="/contact-us#requests">send a content request</Link>{" "}
+        identifying the material and intended use.
       </p>
-
-      <h2>8. Third-Party Links and Services</h2>
+      <h2 id="external">External services and privacy</h2>
       <p>
-        The website may include links to third-party websites or use third-party
-        services for hosting, analytics, advertising, security, or contact
-        features. We are not responsible for third-party content, policies,
-        accuracy, availability, or practices.
+        Restaurant, ordering and delivery sites set their own terms and privacy
+        practices. Check the final order, store, charges and pickup time with
+        the provider before paying. We cannot change purchases made elsewhere.
       </p>
-
-      <h2>9. Advertising</h2>
       <p>
-        This website may display advertisements. Ads are provided by third-party
-        networks or advertisers and do not represent endorsement of the
-        advertiser, product, service, diet, health claim, or website. We aim to
-        maintain clear content, navigation, policies, and disclosures, but we do
-        not guarantee approval or continued participation in any ad program.
+        Our <Link href="/privacy-policy">Privacy Policy</Link> describes meal
+        URLs, page memory, technical requests and email correspondence. The
+        calculator does not currently include third-party advertising scripts.
       </p>
-
-      <h2>10. Disclaimer of Warranties</h2>
+      <h2 id="liability">Warranties and liability</h2>
       <p>
-        The website is provided on an &quot;as is&quot; and &quot;as available&quot;
-        basis. We disclaim all warranties to the fullest extent permitted by law,
-        including warranties of accuracy, reliability, completeness, fitness for
-        a particular purpose, non-infringement, availability, or security.
+        We provide the site as is and as available. To the extent permitted by
+        applicable law, we disclaim express and implied warranties, including
+        accuracy, completeness, availability, fitness for a particular purpose
+        and non-infringement.
       </p>
-
-      <h2>11. Limitation of Liability</h2>
       <p>
-        To the fullest extent permitted by law, Cane&apos;s Nutrition Calculator and its
-        operators are not liable for any direct, indirect, incidental,
-        consequential, special, punitive, or other damages arising from use of
-        the website, inability to use the website, reliance on content, allergy
-        outcomes, dietary choices, or third-party services.
+        To the extent permitted by law, Cane’s Calc and its operators are not
+        liable for direct, indirect, incidental, special, punitive or
+        consequential losses resulting from use of the site, reliance on its
+        content or inability to access it. These terms do not exclude rights or
+        liabilities that applicable law does not allow us to exclude.
       </p>
-
-      <h2>12. Changes to the Website</h2>
+      <h2 id="changes">Changes and applicable law</h2>
       <p>
-        We may update, remove, redesign, restrict, or discontinue any part of
-        the website at any time without notice. We may also update these Terms
-        &amp; Conditions by posting a revised version on this page.
+        We may update, restrict or discontinue features and publish revised
+        terms on this page. The date above identifies the latest revision. These
+        terms are interpreted under the applicable laws of the operator’s
+        jurisdiction, subject to any mandatory protections that apply where you
+        live.
       </p>
-
-      <h2>13. Termination</h2>
       <p>
-        We may restrict or block access to the website if we believe a user has
-        violated these terms, abused the website, attempted to harm the service,
-        or engaged in illegal or harmful activity.
-      </p>
-
-      <h2>14. Governing Law</h2>
-      <p>
-        These terms will be interpreted according to applicable laws in the
-        jurisdiction of the website operator, without regard to conflict-of-law
-        principles. Some rights may vary depending on your location.
-      </p>
-
-      <h2>15. Contact</h2>
-      <p>
-        Questions about these Terms &amp; Conditions may be sent to{" "}
-        <a href="mailto:clicksoftuser35@gmail.com">clicksoftuser35@gmail.com</a>.
-        Replace this placeholder with your real contact email before publishing.
+        For questions about these terms, email{" "}
+        <a href={"mailto:" + contactEmail}>{contactEmail}</a> or use the{" "}
+        <Link href="/contact-us#email">contact page</Link>.
       </p>
     </LegalPage>
   );

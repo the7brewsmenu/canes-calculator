@@ -1,50 +1,47 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
+import "./design.css";
+import "./responsive.css";
+import "./guides.css";
 
-const geistSans = Geist({
+const geist = localFont({
+  src: "../../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2",
+  weight: "100 900",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  display: "swap",
 });
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const barlow = localFont({
+  src: "../../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2",
+  weight: "800",
+  variable: "--font-barlow",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://canesnutritioncalculator.us"),
-  title: "Cane's Nutrition Calculator | Calories, Macros & Allergens",
+  title: "Cane’s Nutrition Calculator | Calories, Macros & Allergens",
   description:
-    "Check calories, protein, carbs, sodium, nutrition facts, and allergen menu details for your favorite Raising Cane's meals.",
-  icons: {
-    icon: [
-      { url: "/favicon.ico", sizes: "any" },
-      { url: "/icon.png", type: "image/png" },
-      { url: "/site-logo.png", type: "image/png" },
-    ],
-    shortcut: "/favicon.ico",
-    apple: "/site-logo.png",
-  },
+    "Calculate your Raising Cane’s meal, compare orders and check ingredient warnings.",
+  icons: { apple: "/site-logo.png" },
   openGraph: {
-    siteName: "Cane's Nutrition",
+    siteName: "Cane’s Calc",
     locale: "en_US",
     type: "website",
+    images: ["/food/box.webp"],
   },
-  twitter: {
-    card: "summary_large_image",
-  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="en-US"
+      className={geist.variable + " " + barlow.variable + " antialiased"}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

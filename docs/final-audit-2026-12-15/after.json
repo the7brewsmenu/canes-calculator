@@ -1,0 +1,1105 @@
+{
+  "report": [
+    {
+      "path": "/",
+      "title": "Raising Cane’s Nutrition Calculator – Calories & Macros",
+      "description": "Build a Raising Cane’s order, compare drinks and sides, and check calories, protein, carbs, fat and sodium with serving sizes and sources.",
+      "canonical": "https://canesnutritioncalculator.us",
+      "og": "https://canesnutritioncalculator.us",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "WebApplication",
+        "WebSite"
+      ],
+      "links": [
+        "/#main",
+        "/",
+        "/#calculator",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/#sources",
+        "/about-us",
+        "/#popular",
+        "/#combos",
+        "/#customize",
+        "/#budget",
+        "/#protein",
+        "/#breakdown",
+        "/#sauce",
+        "/#drinks",
+        "/#faq",
+        "/high-protein-orders",
+        "/gluten-free-menu",
+        "/raising-canes-sauce-nutrition",
+        "/raising-canes-drink-calories",
+        "/contact-us",
+        "/calories-in-raising-canes-chicken-fingers",
+        "/does-raising-canes-have-macaroni-and-cheese",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 2216,
+          "shift": 0,
+          "kb": 460,
+          "requests": 25
+        },
+        {
+          "width": 1440,
+          "lcp": 1240,
+          "shift": 0.0004,
+          "kb": 460,
+          "requests": 25
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/about-us",
+      "title": "About Cane’s Calc | Data Sources & Calculator Method",
+      "description": "See how Cane’s Calc calculates calories and macros, handles combo substitutions, checks nutrition data and explains corrections.",
+      "canonical": "https://canesnutritioncalculator.us/about-us",
+      "og": "https://canesnutritioncalculator.us/about-us",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "AboutPage"
+      ],
+      "links": [
+        "/about-us#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us#purpose",
+        "/about-us#sources",
+        "/about-us#calculation",
+        "/about-us#estimates",
+        "/about-us#corrections",
+        "/#calculator",
+        "/raising-canes-menu#sources",
+        "/combo-comparison#toast",
+        "/contact-us#email",
+        "/disclaimer#allergies",
+        "/contact-us",
+        "/privacy-policy",
+        "/disclaimer",
+        "/terms-and-conditions",
+        "/gluten-free-menu",
+        "/about-us"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 436,
+          "shift": 0,
+          "kb": 298,
+          "requests": 28
+        },
+        {
+          "width": 1440,
+          "lcp": 280,
+          "shift": 0,
+          "kb": 298,
+          "requests": 28
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/allergen-menu",
+      "title": "Raising Cane’s Allergen Menu | Chicken, Sauce & Shared Fryers",
+      "description": "Search Raising Cane’s allergen chart by food or allergen. Check fries, chicken, toast, sauces and regional combos for listed allergens and shared oil warnings.",
+      "canonical": "https://canesnutritioncalculator.us/allergen-menu",
+      "og": "https://canesnutritioncalculator.us/allergen-menu",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList"
+      ],
+      "links": [
+        "/allergen-menu#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/allergen-menu#finder",
+        "/gluten-free-menu",
+        "/allergen-menu#allergen-key",
+        "/allergen-menu#combo-allergens",
+        "/allergen-menu#dip-guide",
+        "/allergen-menu#ordering-check",
+        "/allergen-menu#faq",
+        "/allergen-menu#review",
+        "/allergen-menu#sources",
+        "/raising-canes-menu#combos",
+        "/raising-canes-sauce-nutrition",
+        "/raising-canes-menu#tailgates",
+        "/raising-canes-drink-calories",
+        "/#calculator",
+        "/about-us",
+        "/contact-us",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 432,
+          "shift": 0,
+          "kb": 368,
+          "requests": 25
+        },
+        {
+          "width": 1440,
+          "lcp": 516,
+          "shift": 0,
+          "kb": 368,
+          "requests": 25
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/blog",
+      "title": "Raising Cane’s Nutrition and Ordering Guides | Cane’s Calc",
+      "description": "Compare combo calories, protein, sauces and drink sizes. Find Raising Cane’s sides, Sunday opening hours and Apple Pay guidance.",
+      "canonical": "https://canesnutritioncalculator.us/blog",
+      "og": "https://canesnutritioncalculator.us/blog",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "CollectionPage"
+      ],
+      "links": [
+        "/blog#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/gluten-free-menu",
+        "/#calculator",
+        "/calories-in-raising-canes-chicken-fingers",
+        "/raising-canes-drink-calories",
+        "/raising-canes-sauce-nutrition",
+        "/high-protein-orders",
+        "/does-canes-take-apple-pay",
+        "/is-raising-canes-open-on-sundays",
+        "/does-raising-canes-have-macaroni-and-cheese",
+        "/about-us",
+        "/contact-us",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 376,
+          "shift": 0,
+          "kb": 363,
+          "requests": 18
+        },
+        {
+          "width": 1440,
+          "lcp": 296,
+          "shift": 0.0006,
+          "kb": 417,
+          "requests": 22
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/calories-in-raising-canes-chicken-fingers",
+      "title": "Raising Cane’s Chicken Fingers Calories and Protein | 1 to 6 Pieces",
+      "description": "Compare one to six fingers and see how a cup of sauce changes each serving.",
+      "canonical": "https://canesnutritioncalculator.us/calories-in-raising-canes-chicken-fingers",
+      "og": "https://canesnutritioncalculator.us/calories-in-raising-canes-chicken-fingers",
+      "image": "https://canesnutritioncalculator.us/food/finger.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/calories-in-raising-canes-chicken-fingers#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/calories-in-raising-canes-chicken-fingers#nutrition-per-chicken-finger",
+        "/calories-in-raising-canes-chicken-fingers#one-to-six-fingers-with-or-without-sauce",
+        "/calories-in-raising-canes-chicken-fingers#how-many-calories-are-in-each-combo",
+        "/calories-in-raising-canes-chicken-fingers#what-changes-when-you-add-a-drink",
+        "/calories-in-raising-canes-chicken-fingers#how-to-count-your-share-of-a-tailgate",
+        "/calories-in-raising-canes-chicken-fingers#weight",
+        "/calories-in-raising-canes-chicken-fingers#finger-sides",
+        "/calories-in-raising-canes-chicken-fingers#try",
+        "/#calculator",
+        "/high-protein-orders",
+        "/raising-canes-sauce-nutrition",
+        "/raising-canes-menu#tailgates",
+        "/does-raising-canes-have-macaroni-and-cheese#side-portions",
+        "/contact-us",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 376,
+          "shift": 0,
+          "kb": 234,
+          "requests": 13
+        },
+        {
+          "width": 1440,
+          "lcp": 560,
+          "shift": 0.0004,
+          "kb": 274,
+          "requests": 16
+        }
+      ],
+      "inbound": 6
+    },
+    {
+      "path": "/combo-comparison",
+      "title": "Raising Cane’s Box vs Caniac vs 3 Finger | Calories & Protein",
+      "description": "Compare calories, protein and sodium, then see what changes with extra toast or a different drink.",
+      "canonical": "https://canesnutritioncalculator.us/combo-comparison",
+      "og": "https://canesnutritioncalculator.us/combo-comparison",
+      "image": "https://canesnutritioncalculator.us/food/caniac.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/combo-comparison#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/combo-comparison#compare-the-three-base-meals",
+        "/combo-comparison#what-changes-between-sizes",
+        "/combo-comparison#toast",
+        "/combo-comparison#when-a-smaller-combo-has-more-calories",
+        "/combo-comparison#one-caniac-or-two-3-finger-combos",
+        "/combo-comparison#with-drinks",
+        "/combo-comparison#four-fingers",
+        "/combo-comparison#try",
+        "/#calculator",
+        "/raising-canes-menu#combos",
+        "/raising-canes-drink-calories",
+        "/raising-canes-menu#combo-value",
+        "/contact-us",
+        "/high-protein-orders",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 332,
+          "shift": 0,
+          "kb": 274,
+          "requests": 22
+        },
+        {
+          "width": 1440,
+          "lcp": 848,
+          "shift": 0.0003,
+          "kb": 321,
+          "requests": 26
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/contact-us",
+      "title": "Contact Cane’s Calc | Corrections, Feedback & Privacy",
+      "description": "Report a nutrition error, get help with the calculator or send a privacy request. Find the right contact for restaurant and order questions.",
+      "canonical": "https://canesnutritioncalculator.us/contact-us",
+      "og": "https://canesnutritioncalculator.us/contact-us",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "ContactPage"
+      ],
+      "links": [
+        "/contact-us#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/contact-us#email",
+        "/contact-us#correction",
+        "/contact-us#restaurant",
+        "/contact-us#requests",
+        "/privacy-policy#meal-links",
+        "/about-us#sources",
+        "/raising-canes-menu#city-prices",
+        "/privacy-policy#choices",
+        "/terms-and-conditions#content",
+        "/about-us",
+        "/privacy-policy",
+        "/disclaimer",
+        "/terms-and-conditions",
+        "/#calculator",
+        "/gluten-free-menu",
+        "/contact-us"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 392,
+          "shift": 0,
+          "kb": 235,
+          "requests": 15
+        },
+        {
+          "width": 1440,
+          "lcp": 412,
+          "shift": 0,
+          "kb": 235,
+          "requests": 15
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/disclaimer",
+      "title": "Disclaimer | Cane’s Calc Nutrition, Allergens & Prices",
+      "description": "Understand the limits of Cane’s Calc nutrition estimates, substitutions, allergy information, delivery price samples and restaurant hours.",
+      "canonical": "https://canesnutritioncalculator.us/disclaimer",
+      "og": "https://canesnutritioncalculator.us/disclaimer",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "links": [
+        "/disclaimer#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/disclaimer#independence",
+        "/disclaimer#allergies",
+        "/disclaimer#nutrition",
+        "/disclaimer#prices",
+        "/disclaimer#limits",
+        "/gluten-free-menu",
+        "/combo-comparison#toast",
+        "/about-us#estimates",
+        "/raising-canes-menu#sources",
+        "/terms-and-conditions#liability",
+        "/contact-us#correction",
+        "/about-us",
+        "/contact-us",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/#calculator",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 220,
+          "shift": 0,
+          "kb": 234,
+          "requests": 14
+        },
+        {
+          "width": 1440,
+          "lcp": 208,
+          "shift": 0,
+          "kb": 234,
+          "requests": 14
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/does-canes-take-apple-pay",
+      "title": "Does Cane’s Take Apple Pay? Counter, Drive-Thru and App",
+      "description": "Check what the restaurant confirms and how to verify payment at a counter, drive-thru or app checkout.",
+      "canonical": "https://canesnutritioncalculator.us/does-canes-take-apple-pay",
+      "og": "https://canesnutritioncalculator.us/does-canes-take-apple-pay",
+      "image": "https://canesnutritioncalculator.us/food/sandwich.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/does-canes-take-apple-pay#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/does-canes-take-apple-pay#what-determines-whether-apple-pay-works",
+        "/does-canes-take-apple-pay#how-to-check-before-you-order",
+        "/does-canes-take-apple-pay#what-if-the-option-is-missing",
+        "/does-canes-take-apple-pay#can-i-use-a-phone-for-pickup-or-delivery",
+        "/does-canes-take-apple-pay#how-to-check-whether-a-tap-went-through",
+        "/does-canes-take-apple-pay#pay-in-person",
+        "/does-canes-take-apple-pay#payment-help",
+        "/does-canes-take-apple-pay#try",
+        "/is-raising-canes-open-on-sundays",
+        "/raising-canes-menu#estimate",
+        "/contact-us",
+        "/does-raising-canes-have-macaroni-and-cheese",
+        "/#calculator",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 272,
+          "shift": 0,
+          "kb": 232,
+          "requests": 13
+        },
+        {
+          "width": 1440,
+          "lcp": 672,
+          "shift": 0.0022,
+          "kb": 348,
+          "requests": 16
+        }
+      ],
+      "inbound": 3
+    },
+    {
+      "path": "/does-raising-canes-have-macaroni-and-cheese",
+      "title": "Does Raising Cane’s Have Mac and Cheese? US Sides Compared",
+      "description": "See which sides appear on the US menu and compare fries, toast and coleslaw by serving.",
+      "canonical": "https://canesnutritioncalculator.us/does-raising-canes-have-macaroni-and-cheese",
+      "og": "https://canesnutritioncalculator.us/does-raising-canes-have-macaroni-and-cheese",
+      "image": "https://canesnutritioncalculator.us/food/fries.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/does-raising-canes-have-macaroni-and-cheese#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/does-raising-canes-have-macaroni-and-cheese#side-portions",
+        "/does-raising-canes-have-macaroni-and-cheese#what-changes-with-extra-toast",
+        "/does-raising-canes-have-macaroni-and-cheese#which-combos-include-coleslaw",
+        "/does-raising-canes-have-macaroni-and-cheese#ordering-a-side-for-a-group",
+        "/does-raising-canes-have-macaroni-and-cheese#side-choice",
+        "/does-raising-canes-have-macaroni-and-cheese#side-orders",
+        "/does-raising-canes-have-macaroni-and-cheese#try",
+        "/#calculator",
+        "/combo-comparison#toast",
+        "/raising-canes-menu#combos",
+        "/raising-canes-menu#party-budget",
+        "/calories-in-raising-canes-chicken-fingers#finger-sides",
+        "/allergen-menu#allergen-key",
+        "/gluten-free-menu#gluten-swaps",
+        "/contact-us",
+        "/raising-canes-sauce-nutrition",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 396,
+          "shift": 0,
+          "kb": 232,
+          "requests": 13
+        },
+        {
+          "width": 1440,
+          "lcp": 472,
+          "shift": 0.001,
+          "kb": 316,
+          "requests": 25
+        }
+      ],
+      "inbound": 6
+    },
+    {
+      "path": "/gluten-free-menu",
+      "title": "Raising Cane’s Gluten-Free Menu | Sauce, Fries & Shared Oil",
+      "description": "See which Raising Cane’s foods are listed as gluten-free, check fries and chicken for wheat risks, compare combo swaps and prepare questions for staff.",
+      "canonical": "https://canesnutritioncalculator.us/gluten-free-menu",
+      "og": "https://canesnutritioncalculator.us/gluten-free-menu",
+      "image": "https://canesnutritioncalculator.us/food/slaw.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList"
+      ],
+      "links": [
+        "/gluten-free-menu#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/gluten-free-menu#check",
+        "/gluten-free-menu#gluten-free-options",
+        "/gluten-free-menu#side-and-drink",
+        "/gluten-free-menu#gluten-swaps",
+        "/gluten-free-menu#gluten-contact",
+        "/gluten-free-menu#faq",
+        "/raising-canes-sauce-nutrition",
+        "/allergen-menu#combo-allergens",
+        "/raising-canes-drink-calories",
+        "/#calculator",
+        "/raising-canes-menu#combos",
+        "/allergen-menu#faq",
+        "/allergen-menu#dip-guide",
+        "/gluten-free-menu#questions",
+        "/raising-canes-menu#party-budget",
+        "/contact-us",
+        "/gluten-free-menu",
+        "/about-us",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 364,
+          "shift": 0,
+          "kb": 404,
+          "requests": 23
+        },
+        {
+          "width": 1440,
+          "lcp": 372,
+          "shift": 0,
+          "kb": 404,
+          "requests": 23
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/high-protein-orders",
+      "title": "Raising Cane’s High-Protein Orders | Protein per 100 Calories",
+      "description": "Compare protein per 100 calories alongside actual serving sizes, sodium and complete meal totals.",
+      "canonical": "https://canesnutritioncalculator.us/high-protein-orders",
+      "og": "https://canesnutritioncalculator.us/high-protein-orders",
+      "image": "https://canesnutritioncalculator.us/food/three.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/high-protein-orders#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/high-protein-orders#protein-per-serving-and-per-100-kcal",
+        "/high-protein-orders#how-to-read-the-last-column",
+        "/high-protein-orders#similar-protein-different-meals",
+        "/high-protein-orders#which-orders-reach-40-or-60-g-of-protein",
+        "/high-protein-orders#protein-budget",
+        "/high-protein-orders#protein-tradeoffs",
+        "/high-protein-orders#try",
+        "/#calculator",
+        "/calories-in-raising-canes-chicken-fingers",
+        "/raising-canes-sauce-nutrition",
+        "/raising-canes-drink-calories#tea-sizes",
+        "/#budget",
+        "/contact-us",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 208,
+          "shift": 0,
+          "kb": 233,
+          "requests": 13
+        },
+        {
+          "width": 1440,
+          "lcp": 312,
+          "shift": 0.0108,
+          "kb": 324,
+          "requests": 26
+        }
+      ],
+      "inbound": 4
+    },
+    {
+      "path": "/is-raising-canes-open-on-sundays",
+      "title": "Is Raising Cane’s Open on Sundays? Check Restaurant Hours",
+      "description": "Find Sunday hours for your restaurant and distinguish dining room hours from drive-thru service.",
+      "canonical": "https://canesnutritioncalculator.us/is-raising-canes-open-on-sundays",
+      "og": "https://canesnutritioncalculator.us/is-raising-canes-open-on-sundays",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/is-raising-canes-open-on-sundays#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/is-raising-canes-open-on-sundays#find-this-sunday-s-hours",
+        "/is-raising-canes-open-on-sundays#two-examples-in-baton-rouge-louisiana",
+        "/is-raising-canes-open-on-sundays#can-i-eat-inside-after-8-pm",
+        "/is-raising-canes-open-on-sundays#campus-hours",
+        "/is-raising-canes-open-on-sundays#after-midnight",
+        "/is-raising-canes-open-on-sundays#try",
+        "/raising-canes-menu#party-budget",
+        "/raising-canes-menu#budget-orders",
+        "/does-canes-take-apple-pay#pay-in-person",
+        "/contact-us",
+        "/does-canes-take-apple-pay",
+        "/#calculator",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 224,
+          "shift": 0,
+          "kb": 232,
+          "requests": 13
+        },
+        {
+          "width": 1440,
+          "lcp": 292,
+          "shift": 0.0019,
+          "kb": 354,
+          "requests": 16
+        }
+      ],
+      "inbound": 3
+    },
+    {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy | Cane’s Calc",
+      "description": "Learn how Cane’s Calc handles your meal links, searches, browser storage, technical requests and email messages, and how to make a privacy request.",
+      "canonical": "https://canesnutritioncalculator.us/privacy-policy",
+      "og": "https://canesnutritioncalculator.us/privacy-policy",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "links": [
+        "/privacy-policy#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/privacy-policy#meal-links",
+        "/privacy-policy#browser",
+        "/privacy-policy#technical",
+        "/privacy-policy#email",
+        "/privacy-policy#choices",
+        "/privacy-policy#children",
+        "/privacy-policy#updates",
+        "/#calculator",
+        "/contact-us#email",
+        "/contact-us#requests",
+        "/terms-and-conditions",
+        "/about-us",
+        "/contact-us",
+        "/disclaimer",
+        "/gluten-free-menu",
+        "/privacy-policy"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 188,
+          "shift": 0,
+          "kb": 275,
+          "requests": 22
+        },
+        {
+          "width": 1440,
+          "lcp": 188,
+          "shift": 0,
+          "kb": 275,
+          "requests": 22
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/raising-canes-drink-calories",
+      "title": "Raising Cane’s Drink Calories and Sugar | Tea & Lemonade",
+      "description": "Compare sweet tea, lemonade and half-and-half blends by calories and sugar for three cup sizes.",
+      "canonical": "https://canesnutritioncalculator.us/raising-canes-drink-calories",
+      "og": "https://canesnutritioncalculator.us/raising-canes-drink-calories",
+      "image": "https://canesnutritioncalculator.us/food/drink.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/raising-canes-drink-calories#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/raising-canes-drink-calories#calories-and-sugar-by-drink-size",
+        "/raising-canes-drink-calories#half-tea-half-lemonade",
+        "/raising-canes-drink-calories#how-much-does-a-drink-change-the-box-combo",
+        "/raising-canes-drink-calories#what-does-a-refill-add",
+        "/raising-canes-drink-calories#fountain",
+        "/raising-canes-drink-calories#tea-sizes",
+        "/raising-canes-drink-calories#try",
+        "/#calculator",
+        "/raising-canes-menu#drinks",
+        "/raising-canes-menu#party-budget",
+        "/combo-comparison#with-drinks",
+        "/contact-us",
+        "/raising-canes-sauce-nutrition",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 188,
+          "shift": 0,
+          "kb": 279,
+          "requests": 30
+        },
+        {
+          "width": 1440,
+          "lcp": 312,
+          "shift": 0.0073,
+          "kb": 318,
+          "requests": 33
+        }
+      ],
+      "inbound": 7
+    },
+    {
+      "path": "/raising-canes-menu",
+      "title": "Raising Cane’s Menu & Prices | Combo and Tailgate Calculator",
+      "description": "Compare Raising Cane’s combo, side, drink and Tailgate prices at three US stores. Edit sample prices, estimate an order and split the cost per person.",
+      "canonical": "https://canesnutritioncalculator.us/raising-canes-menu",
+      "og": "https://canesnutritioncalculator.us/raising-canes-menu",
+      "image": "https://canesnutritioncalculator.us/food/caniac.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList"
+      ],
+      "links": [
+        "/raising-canes-menu#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/raising-canes-menu#sources",
+        "/raising-canes-menu#combos",
+        "/raising-canes-menu#extras",
+        "/raising-canes-menu#drinks",
+        "/raising-canes-menu#tailgates",
+        "/raising-canes-menu#city-prices",
+        "/raising-canes-menu#budget-orders",
+        "/raising-canes-menu#combo-value",
+        "/raising-canes-menu#party-budget",
+        "/raising-canes-menu#estimate",
+        "/#calculator",
+        "/raising-canes-sauce-nutrition",
+        "/does-raising-canes-have-macaroni-and-cheese",
+        "/raising-canes-drink-calories",
+        "/calories-in-raising-canes-chicken-fingers",
+        "/raising-canes-menu#stores",
+        "/allergen-menu#ordering-check",
+        "/raising-canes-menu#sauce",
+        "/is-raising-canes-open-on-sundays",
+        "/does-canes-take-apple-pay",
+        "/gluten-free-menu",
+        "/about-us",
+        "/contact-us",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 312,
+          "shift": 0,
+          "kb": 374,
+          "requests": 19
+        },
+        {
+          "width": 1440,
+          "lcp": 292,
+          "shift": 0,
+          "kb": 387,
+          "requests": 20
+        }
+      ],
+      "inbound": 17
+    },
+    {
+      "path": "/raising-canes-sauce-nutrition",
+      "title": "Cane’s Sauce Calories, Sodium & Allergens | Serving Guide",
+      "description": "Check calories, sodium and allergens per cup and calculate the difference between one and two cups.",
+      "canonical": "https://canesnutritioncalculator.us/raising-canes-sauce-nutrition",
+      "og": "https://canesnutritioncalculator.us/raising-canes-sauce-nutrition",
+      "image": "https://canesnutritioncalculator.us/food/sauce.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "Article"
+      ],
+      "links": [
+        "/raising-canes-sauce-nutrition#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/about-us",
+        "/raising-canes-sauce-nutrition#how-much-sauce-did-you-use",
+        "/raising-canes-sauce-nutrition#avoid-counting-the-same-cup-twice",
+        "/raising-canes-sauce-nutrition#what-allergens-are-listed",
+        "/raising-canes-sauce-nutrition#how-much-is-one-dip-per-chicken-finger",
+        "/raising-canes-sauce-nutrition#partial-dips",
+        "/raising-canes-sauce-nutrition#sauce-sodium",
+        "/raising-canes-sauce-nutrition#try",
+        "/#calculator",
+        "/allergen-menu#dip-guide",
+        "/calories-in-raising-canes-chicken-fingers",
+        "/contact-us",
+        "/does-raising-canes-have-macaroni-and-cheese",
+        "/gluten-free-menu",
+        "/privacy-policy",
+        "/terms-and-conditions",
+        "/disclaimer"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 192,
+          "shift": 0,
+          "kb": 274,
+          "requests": 23
+        },
+        {
+          "width": 1440,
+          "lcp": 308,
+          "shift": 0.0144,
+          "kb": 311,
+          "requests": 27
+        }
+      ],
+      "inbound": 9
+    },
+    {
+      "path": "/terms-and-conditions",
+      "title": "Terms & Conditions | Cane’s Calc",
+      "description": "Read the terms for using Cane’s Calc, sharing meal links, referencing original guides and using third-party restaurant services.",
+      "canonical": "https://canesnutritioncalculator.us/terms-and-conditions",
+      "og": "https://canesnutritioncalculator.us/terms-and-conditions",
+      "image": "https://canesnutritioncalculator.us/food/box.webp",
+      "robots": "",
+      "h1": 1,
+      "schemas": [
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "links": [
+        "/terms-and-conditions#main",
+        "/",
+        "/raising-canes-menu",
+        "/#table",
+        "/allergen-menu",
+        "/blog",
+        "/combo-comparison",
+        "/terms-and-conditions#scope",
+        "/terms-and-conditions#results",
+        "/terms-and-conditions#conduct",
+        "/terms-and-conditions#content",
+        "/terms-and-conditions#external",
+        "/terms-and-conditions#liability",
+        "/terms-and-conditions#changes",
+        "/about-us",
+        "/disclaimer",
+        "/contact-us#requests",
+        "/privacy-policy",
+        "/contact-us#email",
+        "/contact-us",
+        "/#calculator",
+        "/gluten-free-menu",
+        "/terms-and-conditions"
+      ],
+      "noAlt": 0,
+      "emptyLinks": 0,
+      "stats": [
+        {
+          "width": 390,
+          "lcp": 168,
+          "shift": 0,
+          "kb": 234,
+          "requests": 14
+        },
+        {
+          "width": 1440,
+          "lcp": 244,
+          "shift": 0,
+          "kb": 250,
+          "requests": 23
+        }
+      ],
+      "inbound": 17
+    }
+  ],
+  "issues": [],
+  "external": [
+    "https://raisingcanes.cdn.prismic.io/raisingcanes/IxTKraMRo_HyNWx2_Allergen%26NutritionalInformation_ALL_DIGITAL_8.26.pdf",
+    "https://www.raisingcanes.com/allergens/",
+    "https://www.raisingcanes.com/menu/",
+    "https://locations.raisingcanes.com/",
+    "https://www.raisingcanes.com/contact-us/",
+    "https://www.raisingcanes.com/terms-of-sale/",
+    "https://support.apple.com/en-us/102626",
+    "https://support.apple.com/en-us/120002",
+    "https://celiac.org/what-is-gluten/sources-of-gluten/",
+    "https://www.fda.gov/food/nutrition-education-resources-materials/gluten-and-food-labeling",
+    "https://locations.raisingcanes.com/la/baton-rouge/202-w.-lee-dr",
+    "https://locations.raisingcanes.com/la/baton-rouge/5195-plank-road",
+    "https://order.raisingcanes.com/",
+    "https://locations.raisingcanes.com/ms/university/900-hill-drive",
+    "https://dineprice.com/raising-canes/"
+  ]
+}

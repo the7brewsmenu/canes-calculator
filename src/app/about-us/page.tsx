@@ -1,99 +1,127 @@
-import type { Metadata } from "next";
-import { LegalPage } from "@/components/LegalPage";
-
-export const metadata: Metadata = {
-  title: "About This Independent Nutrition Guide | Cane's Calculator",
-  description:
-    "Learn about this independent fan-made guide for Raising Cane's calories, nutrition facts, macros, allergen details, and menu research.",
-  alternates: {
-    canonical: "/about-us",
-  },
-};
-
-export default function AboutUsPage() {
+import Link from "next/link";
+import { LegalPage, infoMeta } from "@/components/LegalPage";
+import { NutritionSource } from "@/components/NutritionSource";
+import { nutritionItems, menuItem } from "@/data/menu";
+import { calculateTotals, formatNumber as n } from "@/data/meal";
+const page = "about-us";
+export const metadata = infoMeta(
+  page,
+  "About Cane’s Calc | Data Sources & Calculator Method",
+  "See how Cane’s Calc calculates calories and macros, handles combo substitutions, checks nutrition data and explains corrections.",
+);
+export default function Page() {
   return (
     <LegalPage
-      eyebrow="About"
-      title="About Us"
-      intro="Cane's Nutrition Calculator is an independent, fan-made nutrition calculator built for people who want an easier way to review Raising Cane's nutrition facts, calories, macros, and allergens."
+      page={page}
+      intro="Cane’s Calc is an independent guide to the US Raising Cane’s menu. We help you compare meals, check portions and see how one change affects an order."
     >
-      <h2>Who We Are</h2>
+      <h2 id="purpose">What we do</h2>
       <p>
-        Cane&apos;s Nutrition Calculator is a fan-made informational website created by 
-        independent fast food nutrition researchers. Our content is compiled 
-        and reviewed by individuals who understand fast food menus, macros, and allergen risks, 
-        with the goal of helping you compare Raising Cane&apos;s menu items in a cleaner, 
-        easier-to-use format. The site is designed around an interactive nutrition calculator, menu nutrition
-        table, allergen menu, and educational content about calories, protein,
-        carbohydrates, fat, sodium, sugar, fiber, and allergen codes.
+        We built the <Link href="/#calculator">meal calculator</Link> around
+        questions a menu board can leave open. How much does a second dipping
+        cup add? Does a smaller combo still have fewer calories after you choose
+        a drink? Our <Link href="/blog">ordering guides</Link> link to examples
+        you can adjust yourself.
       </p>
       <p>
-        We are not Raising Cane&apos;s, we do not represent Raising Cane&apos;s, and we
-        are not affiliated with, endorsed by, sponsored by, or officially
-        connected to Raising Cane&apos;s Restaurants, LLC. Raising Cane&apos;s names,
-        menu item names, trademarks, and related brand references belong to
-        their respective owners. This website exists only as an independent
-        reference tool.
+        Raising Cane’s does not operate, sponsor or endorse this site. We don’t
+        take orders or receive restaurant payments.
       </p>
-
-      <h2>Our Purpose</h2>
+      <div className="info-stats">
+        <div>
+          <strong>{nutritionItems.length}</strong>Published entries
+        </div>
+        <div>
+          <strong>{new Set(nutritionItems.map((i) => i.category)).size}</strong>
+          Menu categories
+        </div>
+        <div>
+          <strong>1–12</strong>Servings per item
+        </div>
+      </div>
+      <h2 id="sources">Where our numbers come from</h2>
+      <NutritionSource />
       <p>
-        Our goal is to make nutrition information easier to read and compare.
-        Restaurant nutrition PDFs and tables can be difficult to scan on mobile
-        devices, especially when a visitor wants to build a full meal and
-        compare totals. This site reorganizes nutrition and allergen data into
-        a calculator-style experience so users can review items, add products to
-        a meal, and see estimated totals in one place.
-      </p>
-      <p>
-        The content is intended for general informational and educational use.
-        Visitors can use the calculator, nutrition table, and guide pages to
-        review calories, macros, allergens, and menu details before they order.
-      </p>
-
-      <h2>Data Source and Accuracy</h2>
-      <p>
-        The nutrition and allergen values displayed on this website are based on
-        Raising Cane&apos;s nutrition and allergen information provided for this
-        project. We do not create the underlying restaurant nutrition values.
-        We organize the data into a searchable and interactive tool.
+        We match each item to its serving size. A drink sold in three cup sizes
+        has three entries. Regional combos keep their own values. The{" "}
+        <Link href="/#table">nutrition table</Link> preserves the guide’s
+        rounding and less-than symbols.
       </p>
       <p>
-        Nutrition values may change over time due to recipe updates, supplier
-        changes, regional menu differences, serving-size differences,
-        preparation methods, limited-time items, or updates made by the
-        restaurant. Before making a decision based on nutrition or allergen
-        information, users should verify details directly with Raising Cane&apos;s or
-        the restaurant location where they plan to order.
+        We use the{" "}
+        <a href="https://www.raisingcanes.com/menu/">restaurant’s US menu</a>{" "}
+        for combo contents and advertised calorie ranges. Prices follow a
+        separate, dated sample of delivery listings. See{" "}
+        <Link href="/raising-canes-menu#sources">
+          how the price examples were collected
+        </Link>
+        .
       </p>
-
-      <h2>Not Medical or Dietary Advice</h2>
+      <h2 id="calculation">How we calculate a meal</h2>
       <p>
-        Cane&apos;s Nutrition Calculator does not provide medical, dietetic, allergy,
-        health, weight-loss, or professional nutrition advice. The calculator is
-        a general information tool. If you have diabetes, high blood pressure,
-        food allergies, celiac disease, kidney disease, heart disease, dietary
-        restrictions, or any medical condition, consult a qualified healthcare
-        professional before relying on restaurant nutrition data.
+        For each nutrient, we multiply the listed amount by the number of
+        servings and add the results. A standard combo is one entry, including
+        its listed sides and sauce. Select a drink separately. For special
+        bundles such as the Posty Way, check the published serving before adding
+        extras.
       </p>
-
-      <h2>Editorial Approach</h2>
+      <div className="info-receipt">
+        <h3>Box Combo with regular sweet tea</h3>
+        <div>
+          Box Combo <b>{n(menuItem("box-combo").calories)} kcal</b>
+        </div>
+        <div>
+          Sweet tea · 22 fl oz{" "}
+          <b>{menuItem("sweet-tea-regular").calories} kcal</b>
+        </div>
+        <div>
+          Total{" "}
+          <b>
+            {n(
+              calculateTotals({ "box-combo": 1, "sweet-tea-regular": 1 })
+                .calories,
+            )}{" "}
+            kcal
+          </b>
+        </div>
+        <Link href="/?box-combo=1&sweet-tea-regular=1#calculator">
+          Open this example →
+        </Link>
+      </div>
       <p>
-        We aim to present clear, original, useful content rather than thin or
-        misleading pages. The site includes explanatory sections, menu
-        comparisons, nutrition context, allergen guidance, and legal pages so
-        visitors can understand what the tool does, what it does not do, and how
-        they should use the information responsibly.
+        The macro chart estimates the share of calories from protein and
+        carbohydrates at 4 kcal per gram and fat at 9 kcal per gram. The
+        displayed calorie total uses published calories. Rounding and fiber can
+        cause the two calculations to differ.
       </p>
-
-      <h2>Contact</h2>
+      <h2 id="estimates">Where estimates enter the calculation</h2>
       <p>
-        For corrections, questions, or business inquiries, please visit our
-        contact page or email us at{' '}
-        <a href="mailto:clicksoftuser35@gmail.com">clicksoftuser35@gmail.com</a>.
-        If you are the owner or representative of a trademarked brand
-        referenced on this website and have a concern about how your brand or
-        data is presented, please contact us so we can review it promptly.
+        For arithmetic, we count a value listed as less than 1 g as 0.5 g, and
+        less than 5 mg as 4 mg. These are working estimates. The source gives an
+        upper limit rather than a measured amount.
+      </p>
+      <p>
+        For the <Link href="/combo-comparison#toast">extra-toast swap</Link>, we
+        subtract one standalone serving of coleslaw and add one slice of Texas
+        Toast. The restaurant may use different portions. Allergen flags stay
+        tied to the original combo. Check the replacement ingredients with
+        staff.
+      </p>
+      <h2 id="corrections">Reviews and corrections</h2>
+      <p>
+        In December 2026, we compared the existing records with the August guide
+        and corrected 95 fields across 17 items. Those changes included chicken
+        finger protein and Box Combo sodium.
+      </p>
+      <p>
+        If a number looks wrong,{" "}
+        <Link href="/contact-us#email">
+          send the item, serving size and source edition
+        </Link>
+        . For questions about preparation or a food allergy, contact the
+        restaurant directly. Our{" "}
+        <Link href="/disclaimer#allergies">allergy notice</Link> explains the
+        limits of the chart.
       </p>
     </LegalPage>
   );

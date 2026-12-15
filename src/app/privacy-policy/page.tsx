@@ -1,174 +1,123 @@
-import type { Metadata } from "next";
-import { LegalPage } from "@/components/LegalPage";
-
-export const metadata: Metadata = {
-  title: "Privacy Policy | Cane's Nutrition Calculator",
-  description:
-    "Read the privacy policy for Cane's Nutrition Calculator, including cookies, analytics, advertising, contact information, and third-party services.",
-  alternates: {
-    canonical: "/privacy-policy",
-  },
-};
-
-export default function PrivacyPolicyPage() {
+import Link from "next/link";
+import { LegalPage, infoMeta } from "@/components/LegalPage";
+import { contactEmail } from "@/data/siteInfo";
+const page = "privacy-policy";
+export const metadata = infoMeta(
+  page,
+  "Privacy Policy | Cane’s Calc",
+  "Learn how Cane’s Calc handles your meal links, searches, browser storage, technical requests and email messages, and how to make a privacy request.",
+);
+export default function Page() {
   return (
     <LegalPage
-      eyebrow="Privacy"
-      title="Privacy Policy"
-      intro="This Privacy Policy explains how Cane's Nutrition Calculator may collect, use, protect, and disclose information when visitors use this independent fan-made nutrition calculator website."
+      page={page}
+      intro="You can use Cane’s Calc without an account. This policy explains which selections appear in a link, what stays on your device and what happens when you email us."
     >
-      <h2>1. Overview</h2>
+      <h2 id="meal-links">Meal links and browser history</h2>
       <p>
-        Cane&apos;s Nutrition Calculator is an independent, fan-made website created for
-        informational and educational purposes. We provide nutrition calculator
-        tools, nutrition facts, allergen menu information, and related content
-        for visitors who want to review menu data in a user-friendly format.
+        The <Link href="/#calculator">meal calculator</Link> writes selected
+        item identifiers and quantities into the page address. This lets you
+        reload a meal or open it on another device. Anyone with the link can see
+        those selections.
+      </p>
+      <div className="info-note">
+        <h3>What does a shared link reveal?</h3>
+        <p>
+          For example, <code>?chicken-finger=3</code> represents three chicken
+          fingers. The copy button builds a link from your current meal. It
+          leaves out the comparison baseline and search text.
+        </p>
+      </div>
+      <p>
+        Opening a meal link can include the selections in a request to the site.
+        They may also appear in browser history, synced tabs, bookmarks and
+        server logs. Clearing the meal changes the current address. Copies
+        already shared or saved elsewhere can remain.
+      </p>
+      <h2 id="browser">Search, comparisons and clipboard</h2>
+      <p>
+        Menu searches, allergen filters, comparison baselines, custom price
+        edits and question lists run in page memory. These tools don’t create a
+        server-side profile. Reloading the page resets these temporary choices.
+        A meal encoded in the address can still be restored.
       </p>
       <p>
-        This Privacy Policy describes the types of information that may be
-        collected when you visit the website, how that information may be used,
-        and what choices you may have. By using this website, you agree to the
-        practices described in this Privacy Policy.
-      </p>
-
-      <h2>2. Information We May Collect</h2>
-      <h3>Information You Provide Voluntarily</h3>
-      <p>
-        If you contact us, submit feedback, request a correction, or use a
-        future contact form, we may collect information you choose to provide,
-        such as your name, email address, message content, and any details
-        included in your request.
-      </p>
-      <h3>Automatically Collected Information</h3>
-      <p>
-        Like many websites, we may collect limited technical information when
-        you visit, such as your IP address, browser type, device type, operating
-        system, referring URLs, pages viewed, time spent on pages, general
-        location information, and interactions with website features. This
-        information helps us understand site performance, improve usability, and
-        detect abuse or technical problems.
-      </p>
-
-      <h2>3. Cookies and Similar Technologies</h2>
-      <p>
-        This website may use cookies, local storage, pixels, and similar
-        technologies to operate the site, remember preferences, measure traffic,
-        improve performance, and support advertising or analytics features.
-        Cookies are small files stored on your device by your browser.
+        The calculator does not use cookies or persistent browser storage to
+        save a meal. The site code uses locally hosted fonts and illustrations
+        and includes no third-party advertising or analytics scripts.
       </p>
       <p>
-        You can control cookies through your browser settings. If you block or
-        delete cookies, some website features may not work as intended.
+        Copy controls write the selected meal link, ordering questions or
+        contact address to your clipboard when you use them. Your device may
+        retain clipboard history or sync it to other devices.
       </p>
-
-      <h2>4. Advertising and Google Services</h2>
+      <h2 id="technical">Website requests and service providers</h2>
       <p>
-        This website may display advertisements, including ads served by Google
-        AdSense or other advertising partners. Advertising partners may use
-        cookies or similar technologies to serve ads, measure ad performance,
-        prevent fraud, and personalize or limit advertisements according to
-        their policies and your settings.
-      </p>
-      <p>
-        Google and its partners may use cookies to serve ads based on your prior
-        visits to this website or other websites. You can learn more about how
-        Google uses data from sites and apps that use its services by visiting
-        Google&apos;s privacy and advertising resources. You can also manage ad
-        personalization through Google&apos;s ad settings where available.
+        When you visit, the web server and hosting infrastructure receive
+        technical information such as your IP address, requested URL, request
+        time and browser information. Providers may log requests to deliver
+        pages, diagnose errors and protect the service from abuse.
       </p>
       <p>
-        We aim to follow publisher-friendly practices by providing original
-        content, clear navigation, privacy information, contact information, and
-        transparent disclosures. However, we do not guarantee approval by any
-        advertising network.
+        Hosting and email providers may process information in other countries.
+        We may disclose information as required by law or to protect the site
+        and its users. Restaurant, ordering and reference websites have their
+        own privacy policies.
       </p>
-
-      <h2>5. Analytics</h2>
+      <h2 id="email">Messages and retention</h2>
       <p>
-        We may use analytics tools to understand how visitors use the website.
-        Analytics data may include page views, device information, approximate
-        location, referral sources, search terms, and engagement patterns. This
-        information is generally used in aggregated form to improve the site and
-        identify content that visitors find useful.
+        Choosing a topic on the{" "}
+        <Link href="/contact-us#email">contact page</Link> prepares an email
+        draft. Opening a draft does not send us a message. If you send it, we
+        receive your email address, any display name, the message and any
+        attachments you include.
       </p>
-
-      <h2>6. How We Use Information</h2>
+      <p>
+        We use correspondence to answer questions, investigate errors and handle
+        requests. Messages may remain in the support mailbox for follow-up or
+        recordkeeping. Retention of technical logs and backup copies depends on
+        the provider’s settings. We cannot promise a single deletion date across
+        these systems.
+      </p>
+      <p>
+        Please avoid sending sensitive information. No internet transmission or
+        storage system can guarantee complete security.
+      </p>
+      <h2 id="choices">Your choices and privacy requests</h2>
       <ul>
-        <li>To operate, maintain, and improve the website.</li>
-        <li>To respond to messages, corrections, and support requests.</li>
-        <li>To analyze traffic, usability, and site performance.</li>
-        <li>To detect spam, abuse, fraud, security issues, or technical errors.</li>
-        <li>To display, measure, and improve advertisements where applicable.</li>
-        <li>To comply with legal obligations and enforce site terms.</li>
+        <li>
+          To share a blank calculator, use{" "}
+          <Link href="/#calculator">the calculator homepage</Link> without item
+          parameters.
+        </li>
+        <li>
+          On a shared device, review browser history and copied links separately
+          from clearing the current order.
+        </li>
+        <li>
+          To ask about access, correction or deletion, email{" "}
+          <a href={"mailto:" + contactEmail}>{contactEmail}</a>. Identify the
+          relevant message by date or subject. We may need enough information to
+          verify the request.
+        </li>
       </ul>
-
-      <h2>7. How We Share Information</h2>
       <p>
-        We do not sell personal information directly to visitors. We may share
-        information with service providers that help operate the website, such
-        as hosting providers, analytics tools, advertising partners, security
-        tools, or email/form services. These providers may process information
-        according to their own policies and applicable law.
+        Available rights depend on where you live. For a restaurant account,
+        payment or delivery record, contact the service that handled the order.
       </p>
+      <h2 id="children">Children’s privacy</h2>
       <p>
-        We may also disclose information if required by law, legal process,
-        valid government request, or to protect the rights, safety, and security
-        of the website, users, or others.
+        This general-audience site is not directed to children under 13. We do
+        not knowingly collect personal information from children under 13. If
+        you believe a child has sent personal details,{" "}
+        <Link href="/contact-us#requests">contact us</Link> so we can review the
+        message and address deletion as appropriate.
       </p>
-
-      <h2>8. Third-Party Links</h2>
+      <h2 id="updates">Policy updates</h2>
       <p>
-        This website may link to third-party websites, including official
-        restaurant pages, Google resources, or other informational sources. We
-        are not responsible for the privacy practices, content, or policies of
-        third-party websites. Review their policies before submitting
-        information to them.
-      </p>
-
-      <h2>9. Children&apos;s Privacy</h2>
-      <p>
-        This website is intended for a general audience and is not directed to
-        children under 13. We do not knowingly collect personal information from
-        children under 13. If you believe a child has provided personal
-        information, contact us so we can review and remove it where required.
-      </p>
-
-      <h2>10. Data Security</h2>
-      <p>
-        We use reasonable administrative, technical, and organizational measures
-        to protect information. However, no website, server, transmission method,
-        or storage system can be guaranteed to be completely secure.
-      </p>
-
-      <h2>11. Your Choices</h2>
-      <ul>
-        <li>You can disable cookies in your browser settings.</li>
-        <li>You can avoid submitting personal information through contact forms.</li>
-        <li>You can request correction or deletion of information you provided.</li>
-        <li>You can use available Google tools to manage ad personalization.</li>
-      </ul>
-
-      <h2>12. International Visitors</h2>
-      <p>
-        If you access this website from outside the country where the website is
-        operated, your information may be processed in a different jurisdiction.
-        By using the website, you understand that privacy laws may differ from
-        those in your location.
-      </p>
-
-      <h2>13. Changes to This Privacy Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. Updates will be
-        posted on this page with a revised date. Continued use of the website
-        after changes are posted means you accept the updated policy.
-      </p>
-
-      <h2>14. Contact</h2>
-      <p>
-        For privacy questions or requests, contact us at{" "}
-        <a href="mailto:clicksoftuser35@gmail.com">clicksoftuser35@gmail.com</a>.
-        Replace this placeholder email with your real active contact email
-        before publishing.
+        Changes will appear on this page with a revised date. The{" "}
+        <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>{" "}
+        describe how the site and its tools may be used.
       </p>
     </LegalPage>
   );
