@@ -66,48 +66,80 @@ export const combos = [
     "650–880",
   ),
 ];
-function single(id: string, tx: Price, il: Price) {
+function single(id: string, tx: Price, il: Price, menuCalories?: number) {
   const food = menuItem(id);
   return entry(
     id,
     food.name,
     tx,
     il,
-    food.serving + " · " + food.calories.toLocaleString("en-US") + " kcal",
+    menuCalories === undefined
+      ? food.serving + " · " + food.calories.toLocaleString("en-US") + " kcal"
+      : "US menu: " +
+          menuCalories.toLocaleString("en-US") +
+          " kcal · Guide: " +
+          food.calories.toLocaleString("en-US") +
+          " kcal (" +
+          food.serving +
+          ")",
   );
 }
 export const extras = [
   single("chicken-finger", 199, 199),
-  single("crinkle-cut-fries", 249, 269),
+  single("crinkle-cut-fries", 249, 269, 400),
   single("texas-toast", 138, 135),
-  single("coleslaw", null, null),
+  single("coleslaw", null, null, 100),
   single("canes-sauce", 45, 45),
-  single("chicken-sandwich", 779, 879),
+  single("chicken-sandwich", 779, 879, 780),
 ];
 export const drinks = [
-  entry("sweet-tea", "Sweet tea", 249, 269, "Starting price"),
-  entry("unsweet-tea", "Unsweet tea", 249, 269, "Starting price"),
-  entry("lemonade", "Lemonade", 269, 289, "Starting price"),
+  entry("sweet-tea", "Sweet tea", 249, 269, "22 fl oz · 230 kcal"),
+  entry("unsweet-tea", "Unsweet tea", 249, 269, "22 fl oz · 0 kcal"),
+  entry(
+    "lemonade",
+    "Lemonade",
+    269,
+    289,
+    "22 fl oz · 290 kcal · Combo upgrade costs extra",
+  ),
   entry(
     "half-lemonade",
     "Half tea & half lemonade",
     269,
     null,
-    "Sweet or unsweet tea",
+    "22 fl oz · 260 kcal with sweet tea or 150 kcal with unsweet tea · Combo upgrade costs extra",
   ),
   entry(
     "half-tea",
     "Half sweet & half unsweet tea",
     249,
     null,
-    "Starting price",
+    "22 fl oz · 120 kcal",
   ),
-  entry("fountain", "Fountain drink", 249, 269, "Starting price"),
-  entry("water", "Bottled water", 249, 269, "16.9 or 20 oz listing"),
-  entry("kids-drink", "Kids’ drink", 119, 119, "Choice varies"),
-  single("sweet-tea-jug", 599, 699),
+  entry(
+    "fountain",
+    "Fountain drink",
+    249,
+    269,
+    "22 fl oz · 0–430 kcal depending on flavor",
+  ),
+  entry(
+    "water",
+    "Bottled water",
+    249,
+    269,
+    "16.9 or 20 fl oz · 0 kcal for plain water",
+  ),
+  entry(
+    "kids-drink",
+    "Kids’ drink",
+    119,
+    119,
+    "12 fl oz · 0–230 kcal across listed fountain drinks and teas",
+  ),
+  single("sweet-tea-jug", 599, 699, 1380),
   single("unsweet-tea-jug", 599, 699),
-  single("lemonade-jug", 1089, 1089),
+  single("lemonade-jug", 1089, 1089, 1750),
 ];
 function pack(count: number, sauces: number, people: string, price: Price) {
   return {
@@ -116,7 +148,15 @@ function pack(count: number, sauces: number, people: string, price: Price) {
       count + "-Finger Tailgate",
       price,
       null,
-      sauces + " sauces · serves " + people,
+      sauces +
+        " sauces" +
+        (people ? " · serves " + people : "") +
+        " · " +
+        (
+          count * menuItem("chicken-finger").calories +
+          sauces * menuItem("canes-sauce").calories
+        ).toLocaleString("en-US") +
+        " kcal estimated with all sauce",
     ),
     count,
   };
@@ -127,4 +167,26 @@ export const packs = [
   pack(75, 25, "20–22", 11899),
   pack(100, 33, "27–29", null),
 ];
-export const catalog = [...combos, ...extras, ...drinks, ...packs];
+// Separate ordering-menu observations. Never substitute these for an unknown local unit price.
+export const otherOrders = [
+  pack(200, 66, "", null),
+  pack(300, 99, "", null),
+  single("ketchup", null, null),
+];
+export const references: Record<string, string> = {
+  coleslaw: "$1.35–$1.38",
+  "pack-25": "$41.99–$43.99",
+  "pack-50": "$79.99–$81.99",
+  "pack-75": "$118.99–$120.99",
+  "pack-100": "$142.99–$150.99",
+  "pack-200": "$281.98–$289.98",
+  "pack-300": "$420.97–$428.97",
+  ketchup: "$0.00 in the ordering sample",
+};
+export const catalog = [
+  ...combos,
+  ...extras,
+  ...drinks,
+  ...packs,
+  ...otherOrders,
+];

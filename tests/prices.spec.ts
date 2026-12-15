@@ -32,3 +32,33 @@ test("Store samples, local prices, missing prices and split totals", async ({
     ).toBe(width);
   }
 });
+
+test("Official menu calories, alternate price sources and serving lookup", async ({
+  page,
+}) => {
+  await page.goto("/raising-canes-menu");
+  for (const [selector, n] of [
+    ["#combos .pm-art", 5],
+    ["#extras .pm-row", 6],
+    ["#drinks .pm-row", 11],
+    ["#tailgates .pm-row", 4],
+    ["#servings details a", 117],
+  ] as const)
+    await expect(page.locator(selector)).toHaveCount(n);
+  await expect(page.locator("#extras")).toContainText(
+    "US menu: 400 kcal · Guide: 420 kcal",
+  );
+  await expect(page.locator("#drinks")).toContainText("1,750 kcal");
+  await expect(page.locator("#tailgates")).toContainText("19,270 kcal");
+  await expect(page.locator("#tailgates")).toContainText("$142.99");
+  await page.getByLabel("Add 100-Finger Tailgate").click();
+  await expect(page.locator(".pm-total")).toContainText("Enter a price");
+  await page.getByLabel("100-Finger Tailgate unit price").fill("145");
+  await expect(page.locator(".pm-total")).toContainText("$145.00");
+  await page.locator("#servings input").fill("Sprite 22");
+  const match = page.locator("#servings details a");
+  await expect(match).toHaveCount(1);
+  await expect(match).toContainText("260 kcal");
+  await match.click();
+  await expect(page.locator(".totals")).toContainText("260");
+});

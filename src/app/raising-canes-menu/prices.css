@@ -431,3 +431,71 @@
 .pm #box-extras article a {
   margin-top: auto;
 }
+
+.pm .pm-row .pm-reference {
+  color: #8d321e;
+  font-weight: 650;
+}
+.pm .pm-reference a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.pm-finder {
+  padding: clamp(14px, 3vw, 26px);
+  margin-top: 18px;
+}
+.pm-finder label,
+.pm-finder summary {
+  font-weight: 750;
+}
+.pm-finder input {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #bdb2a4;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 400;
+  background: white;
+}
+.pm-finder p {
+  margin-bottom: 12px;
+}
+.pm-finder details {
+  border-top: 1px solid var(--edge);
+}
+.pm-finder summary {
+  cursor: pointer;
+  padding: 15px 0;
+}
+.pm-finder details[open] summary {
+  color: #982613;
+}
+.pm .pm-finder details a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px dashed var(--edge);
+  padding: 13px 0;
+  font-size: 14px;
+  text-decoration: none;
+}
+.pm-finder details a:hover span {
+  text-decoration: underline;
+}
+.pm-finder details small {
+  display: block;
+  color: #575149;
+  font-weight: 500;
+}
+.pm-finder details b {
+  white-space: nowrap;
+  color: var(--ink);
+}
+.pm-row > div:first-child,
+.pm-finder span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}

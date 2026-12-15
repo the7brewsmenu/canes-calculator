@@ -1,4 +1,5 @@
 "use client";
+import { ServingFinder } from "./ServingFinder";
 import { BuyingGuide } from "./BuyingGuide";
 import Image from "next/image";
 import Link from "next/link";
@@ -13,6 +14,8 @@ import {
   extras,
   drinks,
   packs,
+  otherOrders,
+  references,
   type Entry,
 } from "./prices";
 function money(cents: number) {
@@ -73,7 +76,11 @@ export default function PriceMenu() {
             ? edits[key(i)] === undefined
               ? "No sample"
               : "Enter price"
-            : money(p)}
+            : (drinks.includes(i) &&
+              !i.id.endsWith("-jug") &&
+              edits[key(i)] === undefined
+                ? "From "
+                : "") + money(p)}
           {edits[key(i)] !== undefined && p !== null && (
             <small>Your price</small>
           )}
@@ -94,7 +101,9 @@ export default function PriceMenu() {
               id={i.id === "canes-sauce" ? "sauce" : undefined}
             >
               <div>
-                {extras.includes(i) || i.id.endsWith("-jug") ? (
+                {extras.includes(i) ||
+                i.id.endsWith("-jug") ||
+                i.id === "ketchup" ? (
                   <Link prefetch={false} href={"/?" + i.id + "=1#calculator"}>
                     {i.name} ↗
                   </Link>
@@ -107,6 +116,21 @@ export default function PriceMenu() {
                     ? " · " + money(p / i.count) + " per finger"
                     : ""}
                 </small>
+                {i.prices[store] === null && (
+                  <small className="pm-reference">
+                    {references[i.id] ? (
+                      <>
+                        Other stores · {references[i.id]}{" "}
+                        <a href="#sources">Oct 26 sample</a>
+                      </>
+                    ) : (
+                      <>
+                        Houston &amp; Dallas · from {money(i.prices[0]!)}{" "}
+                        <a href="#city-prices">Nov 6 sample</a>
+                      </>
+                    )}
+                  </small>
+                )}
               </div>
               {amount(i)}
             </div>
@@ -143,6 +167,8 @@ export default function PriceMenu() {
           ["extras", "Sides & sauce"],
           ["drinks", "Drinks"],
           ["tailgates", "Tailgates"],
+          ["more-orders", "Bulk orders & ketchup"],
+          ["servings", "All drink sizes & nutrition"],
           ["city-prices", "Compare stores"],
           ["budget-orders", "Meal budgets"],
           ["combo-value", "Combo value"],
@@ -221,7 +247,9 @@ export default function PriceMenu() {
           <section id="extras">
             <h2>Sides, sauce and individual items</h2>
             <p>
-              Count only extras beyond what your combo includes. Check{" "}
+              Count only extras beyond what your combo includes. Where two
+              calorie values appear, the first comes from the US menu and the
+              second from the nutrition guide used by the calculator. Check{" "}
               <Link prefetch={false} href="/raising-canes-sauce-nutrition">
                 sauce portions
               </Link>{" "}
@@ -239,8 +267,10 @@ export default function PriceMenu() {
           <section id="drinks">
             <h2>Drinks and gallon jugs</h2>
             <p>
-              Standalone drink listings can change with cup size and flavor.
-              Compare{" "}
+              Cup prices are starting prices. Calories use the size shown, which
+              may differ from the lowest-priced size. Jugs are priced by the
+              gallon. Bottled water, mixed sweet and unsweet tea and kids’
+              drinks come from the delivery listings. Compare{" "}
               <Link prefetch={false} href="/raising-canes-drink-calories">
                 drink calories by size
               </Link>
@@ -251,7 +281,9 @@ export default function PriceMenu() {
           <section id="tailgates">
             <h2>Tailgate prices for groups</h2>
             <p>
-              Serving estimates come from Cane’s. Price per finger divides the
+              Cane’s lists 130 calories per finger and 190 per 1.5 oz sauce. We
+              multiply these by the quantities in each pack. Subtract 190
+              calories for each untouched cup. Price per finger divides the
               whole pack price, including sauces, by the finger count. Budget
               separately for sides and drinks.
             </p>
@@ -267,6 +299,18 @@ export default function PriceMenu() {
               to calculate one person’s portion.
             </p>
           </section>
+          <section id="more-orders">
+            <h2>Large orders and ketchup</h2>
+            <p>
+              These additional listings come from an October ordering sample.
+              Confirm availability, sauce portions and prices with your
+              restaurant. Add an item and enter your local price in{" "}
+              <a href="#estimate">My estimate</a>, including zero for a
+              complimentary packet.
+            </p>
+            {rows(otherOrders)}
+          </section>
+          <ServingFinder />
         </div>
         <aside className="pm-bill" id="estimate">
           <div className="pm-bill-head">

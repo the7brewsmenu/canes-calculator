@@ -10,7 +10,7 @@ import "./prices.css";
 const pageTitle =
   "Raising Cane’s Menu & Prices | Combo and Tailgate Calculator";
 const description =
-  "Compare Raising Cane’s combo, side, drink and Tailgate prices at three US stores. Edit sample prices, estimate an order and split the cost per person.";
+  "Explore all 23 Raising Cane’s US menu listings with calories, sample prices, drink sizes and Tailgate totals. Build an order and split the bill.";
 export const metadata = {
   title: pageTitle,
   description,
@@ -59,9 +59,10 @@ const faq = [
   [
     "Why does an item say “No sample”?",
     <>
-      The price source did not report that item at the selected store. Add the
-      item and enter its unit price from your local menu. The estimate waits for
-      all missing prices before showing a total.
+      The selected store has no recorded price for this item. Other stores’
+      prices are shown for comparison only. Add the item and enter its unit
+      price from your local menu. The estimate waits for all missing prices
+      before showing a total.
     </>,
   ],
   [
@@ -85,12 +86,13 @@ export default function Menu() {
           <div>
             <p className="eyebrow">
               <span className="checks" />
-              US menu · November 2026 samples
+              US menu · October & November 2026 samples
             </p>
             <h1>Raising Cane’s menu &amp; prices</h1>
             <p>
-              Compare three delivery menus, build a sample order and split the
-              bill. For today’s pickup prices,{" "}
+              Explore 5 combos, 6 extras, 8 drinks and 4 Tailgates from the US
+              menu, plus additional ordering options. Compare sample prices and
+              split the bill. For today’s pickup prices,{" "}
               <a href="https://order.raisingcanes.com/">
                 choose your restaurant
               </a>
@@ -138,9 +140,20 @@ export default function Menu() {
           <p>
             The{" "}
             <a href="https://www.raisingcanes.com/menu/">official US menu</a>{" "}
-            provides combo contents, calorie ranges and Tailgate servings.
-            Individual calorie figures and calculator starting values follow the
-            nutrition guide, which can differ from the menu.
+            provides combo ranges, extras, drinks and Tailgate quantities.
+            Fries, coleslaw, the sandwich, jug lemonade and jug sweet tea have
+            different calorie figures in the nutrition guide. Calculator links
+            use guide values.
+          </p>
+          <p>
+            For missing local prices and additional options,{" "}
+            <a href="https://janesrestaurant.com/menu/raising-canes-menu/">
+              Janes Restaurant Directory
+            </a>{" "}
+            reports online ordering prices from Baton Rouge, Dallas and Las
+            Vegas on October 26, 2026. These ranges stay separate from the
+            delivery estimate. The public US menu does not publish a single
+            national price list.
           </p>
           <NutritionSource />
           <p>
