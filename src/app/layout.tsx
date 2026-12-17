@@ -18,7 +18,10 @@ const barlow = localFont({
   display: "swap",
 });
 
+const adsenseClient = "ca-pub-9766125201390520";
+
 export const metadata: Metadata = {
+  other: { "google-adsense-account": adsenseClient },
   metadataBase: new URL("https://canesnutritioncalculator.us"),
   title: "Cane’s Nutrition Calculator | Calories, Macros & Allergens",
   description:
@@ -43,6 +46,13 @@ export default function RootLayout({
       lang="en-US"
       className={geist.variable + " " + barlow.variable + " antialiased"}
     >
+      <head>
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

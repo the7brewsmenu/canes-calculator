@@ -77,7 +77,10 @@ export function SiteFooter() {
         <nav aria-label="Legal">
           <strong>Site information</strong>
           <Link prefetch={false} href="/privacy-policy">
-            Privacy
+            Privacy Policy
+          </Link>
+          <Link prefetch={false} href="/privacy-policy#advertising">
+            Ads &amp; cookies
           </Link>
           <Link prefetch={false} href="/terms-and-conditions">
             Terms

@@ -81,8 +81,22 @@ export default function Page() {
       </p>
       <p>
         Our <Link href="/privacy-policy">Privacy Policy</Link> describes meal
-        URLs, page memory, technical requests and email correspondence. The
-        calculator does not currently include third-party advertising scripts.
+        URLs, page memory, technical requests and email correspondence.
+      </p>
+      <h2 id="advertising">Advertising and third-party offers</h2>
+      <p>
+        Cane’s Calc may earn revenue through Google AdSense. An ad does not
+        imply that we or Raising Cane’s endorse the advertiser. Advertisers set
+        their own prices and offer terms. Check these on the advertiser’s
+        website before making a purchase.
+      </p>
+      <p>
+        You can use the calculator without clicking an ad. Do not generate
+        artificial clicks or impressions. See our{" "}
+        <Link href="/privacy-policy#advertising">
+          advertising and cookie policy
+        </Link>{" "}
+        for details on data use and personalization controls.
       </p>
       <h2 id="liability">Warranties and liability</h2>
       <p>

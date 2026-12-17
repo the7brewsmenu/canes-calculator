@@ -5,13 +5,13 @@ const page = "privacy-policy";
 export const metadata = infoMeta(
   page,
   "Privacy Policy | Cane’s Calc",
-  "Learn how Cane’s Calc handles your meal links, searches, browser storage, technical requests and email messages, and how to make a privacy request.",
+  "Learn how Cane’s Calc handles meal links, Google AdSense, advertising cookies and email. Find ad personalization controls and request help with your data.",
 );
 export default function Page() {
   return (
     <LegalPage
       page={page}
-      intro="You can use Cane’s Calc without an account. This policy explains which selections appear in a link, what stays on your device and what happens when you email us."
+      intro="You can use Cane’s Calc without an account. Learn what meal links reveal, how advertising cookies work and how to manage your privacy choices."
     >
       <h2 id="meal-links">Meal links and browser history</h2>
       <p>
@@ -43,13 +43,64 @@ export default function Page() {
       </p>
       <p>
         The calculator does not use cookies or persistent browser storage to
-        save a meal. The site code uses locally hosted fonts and illustrations
-        and includes no third-party advertising or analytics scripts.
+        save a meal. Advertising services may use cookies for other purposes, as
+        described below.
       </p>
       <p>
         Copy controls write the selected meal link, ordering questions or
         contact address to your clipboard when you use them. Your device may
         retain clipboard history or sync it to other devices.
+      </p>
+      <h2 id="advertising">Google AdSense and advertising cookies</h2>
+      <p>
+        We use Google AdSense and may earn revenue from ads. When your browser
+        loads Google’s advertising code, Google may receive your IP address,
+        browser and device details, and the page address. That address can
+        include the meal selections described above.
+      </p>
+      <p>
+        Google and other third-party advertising vendors may use cookies, web
+        beacons and similar identifiers to deliver ads, measure performance,
+        limit repeated ads and detect fraud. Depending on your choices and
+        location, Google and its partners may personalize ads based on earlier
+        visits to this site or other websites.
+      </p>
+      <p>
+        Read{" "}
+        <a href="https://policies.google.com/technologies/partner-sites">
+          how Google uses data on partner sites
+        </a>{" "}
+        and review{" "}
+        <a href="https://support.google.com/adsense/answer/94149">
+          Google’s certified ad networks
+        </a>
+        . The networks involved can vary by ad and location.
+      </p>
+      <div className="info-note">
+        <h3>How to change your ad choices</h3>
+        <ul>
+          <li>
+            If a consent message appears, use its controls to choose which
+            purposes and vendors you allow. Where available, reopen privacy
+            settings to change or withdraw consent.
+          </li>
+          <li>
+            Use{" "}
+            <a href="https://adssettings.google.com/">Google Ads Settings</a> to
+            manage personalized ads, or{" "}
+            <a href="https://optout.aboutads.info/">WebChoices</a> to opt out of
+            interest-based advertising from participating companies.
+          </li>
+          <li>
+            You can block or delete cookies in your browser. Clearing cookies
+            may reset saved choices. Turning off personalization can still leave
+            ads based on the page you are reading.
+          </li>
+        </ul>
+      </div>
+      <p>
+        For questions about this site’s use of advertising,{" "}
+        <Link href="/contact-us#requests">send a privacy request</Link>.
       </p>
       <h2 id="technical">Website requests and service providers</h2>
       <p>

@@ -53,6 +53,10 @@ export function LegalPage({
   const current = infoPages[page],
     Icon = icons[page],
     path = "/" + page;
+  const updated =
+    page === "privacy-policy" || page === "terms-and-conditions"
+      ? "2026-12-17"
+      : "2026-12-15";
   const sections = Children.toArray(children).flatMap((el) =>
     isValidElement<{ id: string; children: ReactNode }>(el) && el.type === "h2"
       ? [el.props]
@@ -72,7 +76,7 @@ export function LegalPage({
               name: current.title,
               description: intro,
               url: "https://canesnutritioncalculator.us" + path,
-              dateModified: "2026-12-15",
+              dateModified: updated,
               inLanguage: "en-US",
               isPartOf: {
                 "@type": "WebSite",
@@ -91,7 +95,13 @@ export function LegalPage({
             <h1>{current.title}</h1>
             <p>{intro}</p>
             <small>
-              Updated <time dateTime="2026-12-15">December 15, 2026</time>
+              Updated{" "}
+              <time dateTime={updated}>
+                {new Date(updated).toLocaleDateString("en-US", {
+                  dateStyle: "long",
+                  timeZone: "UTC",
+                })}
+              </time>
             </small>
           </div>
           <div className="info-mark" aria-hidden="true">
